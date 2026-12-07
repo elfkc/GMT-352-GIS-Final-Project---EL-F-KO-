@@ -50,9 +50,13 @@ flowchart LR
 
 ## 4. Repository Structure (Week 1 )
 
-- # UN Sustainable Development Goals (SDG) Investigation : Investigation of UN SDG 14, SDG 8, and SDG 12 targets/indicators, Mediterranean case examples (Spain & Türkiye), and planned GIS workflow.
-- # Problem Definition, Geospatial Process, and Scopus Literature Foundation: Problem statement, multi-step geospatial engineering workflow, and Scopus literature integration (Leka et al., 2022).
-- # Legal and Ethical Aspects: National legal framework (Laws No. 3621, 2872, and 6698), open-data licenses, geospatial standards, and ethical principles.
-- # Requirements Ready – I: Mini-World, Stakeholders, Data Sources, and Initial Requirements:  Mini-world definition, 5 stakeholder groups, open-source data plan, and Functional / Non-Functional Requirements.
+- # UN Sustainable Development Goals (SDG) Investigation :
+- Investigation of UN SDG 14, SDG 8, and SDG 12 targets/indicators, Mediterranean case examples (Spain & Türkiye), and planned GIS workflow.
+- # Problem Definition, Geospatial Process, and Scopus Literature Foundation:
+- Problem statement, multi-step geospatial engineering workflow, and Scopus literature integration (Leka et al., 2022).
+- # Legal and Ethical Aspects:
+- National legal framework (Laws No. 3621, 2872, and 6698), open-data licenses, geospatial standards, and ethical principles.
+- # Requirements Ready – I: Mini-World, Stakeholders, Data Sources, and Initial Requirements:
+- Mini-world definition, 5 stakeholder groups, open-source data plan, and Functional / Non-Functional Requirements.
 
 ---
