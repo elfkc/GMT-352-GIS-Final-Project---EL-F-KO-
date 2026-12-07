@@ -3,7 +3,6 @@
 
 - **Institution:** Hacettepe University, Department of Geomatics Engineering
 - **Course:** GMT 352 – Geographical Information Systems
-- **Instructor:** Dr. Berk Anbaroğlu
 - **Student:** Elif Koç
 - **Study Area:** Sustainable Coastal & Marine Tourism Carrying Capacity GIS (İzmir – Muğla – Antalya)
 
@@ -51,9 +50,9 @@ flowchart LR
 
 ## 4. Repository Structure (Week 1 )
 
-- [`un_sdg_investigation.md`](./un_sdg_investigation.md) – Investigation of UN SDG 14, SDG 8, and SDG 12 targets/indicators, Mediterranean case examples (Spain & Türkiye), and planned GIS workflow.
-- [`problem_definition.md`](./problem_definition.md) – Problem statement, multi-step geospatial engineering workflow, and Scopus literature integration (Leka et al., 2022).
-- [`legal_and_ethical_aspects.md`](./legal_and_ethical_aspects.md) – National legal framework (Laws No. 3621, 2872, and 6698), open-data licenses, geospatial standards, and ethical principles.
-- [`requirements_week1.md`](./requirements_week1.md) – Mini-world definition, 5 stakeholder groups, open-source data plan, and Functional / Non-Functional Requirements.
+- # UN Sustainable Development Goals (SDG) Investigation : Investigation of UN SDG 14, SDG 8, and SDG 12 targets/indicators, Mediterranean case examples (Spain & Türkiye), and planned GIS workflow.
+- # Problem Definition, Geospatial Process, and Scopus Literature Foundation: Problem statement, multi-step geospatial engineering workflow, and Scopus literature integration (Leka et al., 2022).
+- # Legal and Ethical Aspects: National legal framework (Laws No. 3621, 2872, and 6698), open-data licenses, geospatial standards, and ethical principles.
+- # Requirements Ready – I: Mini-World, Stakeholders, Data Sources, and Initial Requirements:  Mini-world definition, 5 stakeholder groups, open-source data plan, and Functional / Non-Functional Requirements.
 
 ---
