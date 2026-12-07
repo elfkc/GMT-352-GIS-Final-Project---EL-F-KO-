@@ -1,7 +1,4 @@
 # UN Sustainable Development Goals (SDG) Investigation
-  
-
-**Study Area:** İzmir – Muğla – Antalya Aegean and Mediterranean Coastline, Türkiye  
 ---
 
 ## 1. Why Sustainable Tourism Connects SDG 14, SDG 8, and SDG 12
