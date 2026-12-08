@@ -39,20 +39,9 @@ flowchart LR
 - **Open-Source Datasets:**
   - **OpenStreetMap (OSM):** Coastal tourism facilities, hotels, marinas, beaches, and dive centers.
   - **Protected Planet (WDPA):** Official polygon boundaries of Marine Protected Areas and ÖÇKB zones.
-  - **Copernicus Marine Service (CMEMS) & EMODnet:** Satellite marine water indicators (chlorophyll-a, turbidity) and seabed habitat layers.
+  - **Copernicus Marine Service (CMEMS) & EMODnet:** Satellite marine water indicators and seabed habitat layers.
   - **TÜRÇEV Blue Flag & National Bathing Water Records:** Eco-certified beaches/marinas and national microbiological water quality benchmarks.
 - **Technical & Legal Standards:**
-  - **Spatial Database:** PostgreSQL with PostGIS extension (`GiST` spatial indexing and `ST_IsValid` geometry checks).
-  - **Coordinate Reference Systems (CRS):** Storage in `EPSG:4326` (WGS 84) and metric spatial calculations in UTM Zones `EPSG:32635` and `EPSG:32636` (aligned with TUCBS and INSPIRE principles).
+  - **Spatial Database:** PostgreSQL with PostGIS extension.
+  - **Coordinate Reference Systems (CRS):** Storage in `EPSG:4326` (WGS 84) and metric spatial calculations in UTM Zones `EPSG:32635` and `EPSG:32636`.
   - **Privacy & Data Ethics:** Fully compliant with Turkish Personal Data Protection Law No. 6698 (**KVKK**) by storing only aggregated, anonymized zone-level visitor and boat counts, and clearly labeling `real` vs. `synthetic` records.
-
----
-
-## 4. Repository Structure (Week 1 )
-
-- **UN Sustainable Development Goals (SDG) Investigation :** Investigation of UN SDG 14, SDG 8, and SDG 12 targets/indicators, Mediterranean case examples (Spain & Türkiye), and planned GIS workflow.
-- **Problem Definition, Geospatial Process, and Scopus Literature Foundation:** Problem statement, multi-step geospatial engineering workflow, and Scopus literature integration (Leka et al., 2022).
-- **Legal and Ethical Aspects:** National legal framework (Laws No. 3621, 2872, and 6698), open-data licenses, geospatial standards, and ethical principles.
-- ** Requirements Ready – I: Mini-World, Stakeholders, Data Sources, and Initial Requirements:** Mini-world definition, 5 stakeholder groups, open-source data plan, and Functional / Non-Functional Requirements.
-
----
