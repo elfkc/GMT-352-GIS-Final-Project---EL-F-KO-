@@ -12,7 +12,7 @@
 
 This repository contains my final project for GMT 352 – Geographical Information Systems. The aim of this project is to design and build a relational spatial database to support sustainable coastal and marine tourism along the İzmir – Muğla – Antalya coastline in Türkiye.
 
-High seasonal tourism brings important local jobs and income, but it also puts heavy pressure on beaches, bathing water quality, and Marine Protected Areas (ÖÇKB / MPA). Following the Pressure–State–Response (PSR) approach from Leka et al. (2022), my system combines open-source spatial datasets to measure carrying capacity, detect environmental risks, and evaluate key UN Sustainable Development Goals (SDG 14, SDG 8, and SDG 12).
+High seasonal tourism brings important local jobs and income, but it also puts heavy pressure on beaches, bathing water quality, and Marine Protected Areas. Following the Pressure–State–Response (PSR) approach from Leka et al. (2022), my system combines open-source spatial datasets to measure carrying capacity, detect environmental risks, and evaluate key UN Sustainable Development Goals (SDG 14, SDG 8, and SDG 12).
 
 ---
 
@@ -45,3 +45,4 @@ flowchart LR
   - **Spatial Database:** PostgreSQL with PostGIS extension.
   - **Coordinate Reference Systems (CRS):** Storage in `EPSG:4326` (WGS 84) and metric spatial calculations in UTM Zones `EPSG:32635` and `EPSG:32636`.
   - **Privacy & Data Ethics:** Fully compliant with Turkish Personal Data Protection Law No. 6698 (**KVKK**) by storing only aggregated, anonymized zone-level visitor and boat counts, and clearly labeling `real` vs. `synthetic` records.
+  
