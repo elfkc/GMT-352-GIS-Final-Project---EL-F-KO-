@@ -309,10 +309,10 @@ stateDiagram-v2
     Restricted --> Warning : Water quality restored, ratio still 0.81 - 1.00
     Restricted --> Normal : Capacity and water quality both safe
 
-    Normal : Open for standard tourism
-    Normal : SDG 14 and SDG 8.9 balanced
-    Warning : High crowding alert issued
-    Warning : Boat anchoring and visitor monitoring increased
+    Normal : NORMAL
+    Normal : Open for standard tourism (SDG 14 & 8.9 balanced)
+    Warning : WARNING
+    Warning : High crowding alert & increased boat monitoring
+    Restricted : RESTRICTED
     Restricted : Temporary capacity cap or bathing advisory
-    Restricted : Mandatory environmental response triggered
 ```
