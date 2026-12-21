@@ -1,0 +1,4062 @@
+{
+  "type": "FeatureCollection",
+  "name": "osm_coastal_tourism_facilities_real",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.345434,
+          38.31617
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1420093677",
+        "facility_name": "Radisson Blue",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.34064,
+          38.316719
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1424193821",
+        "facility_name": "Lord Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.361915,
+          38.306806
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2180001956",
+        "facility_name": "Cesme Sirin Villa Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.311584,
+          38.352753
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2316818493",
+        "facility_name": "Dolphinland Diving Center",
+        "facility_type": "dive_center",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.380822,
+          38.256185
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2325415041",
+        "facility_name": "Antmare Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.381793,
+          38.254214
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2325415063",
+        "facility_name": "Hotel Shaka Marine",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.377506,
+          38.245374
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2325421186",
+        "facility_name": "DoubleTree by Hilton Cesme Alacati Beach Resort",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.38026,
+          38.279365
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3122649658",
+        "facility_name": "OSM Hotel (Çeşme)",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.372528,
+          38.277461
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3556110528",
+        "facility_name": "Manta B&B",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.329761,
+          38.324764
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3610538648",
+        "facility_name": "Miplaya Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.329028,
+          38.324709
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3610540845",
+        "facility_name": "MaviTatil Köyü",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.379749,
+          38.280258
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4866826902",
+        "facility_name": "Çayırlı Alaçatı Butik Otel / Cayirli Alacati Boutique Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.379898,
+          38.280299
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4889823821",
+        "facility_name": "Çayırlı Alaçatı Butik Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.234634,
+          38.289349
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6335195374",
+        "facility_name": "Ionia Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.367086,
+          38.28969
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6584760874",
+        "facility_name": "The Stay Warehouse",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.375438,
+          38.284645
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6643645847",
+        "facility_name": "Afet Hanım Konağı",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.375951,
+          38.28327
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6711177386",
+        "facility_name": "OSM Hotel (Çeşme)",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.385139,
+          38.24787
+        ]
+      },
+      "properties": {
+        "osm_id": "node_7131917808",
+        "facility_name": "ION CLUB Windsurf Beach",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.384194,
+          38.249437
+        ]
+      },
+      "properties": {
+        "osm_id": "node_7131917809",
+        "facility_name": "Myga Surf City",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.384306,
+          38.251183
+        ]
+      },
+      "properties": {
+        "osm_id": "node_7132072402",
+        "facility_name": "Bubi Sörf Okulu",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.385699,
+          38.248721
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8015797085",
+        "facility_name": "Ion Club Beach",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.387632,
+          38.337241
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8376672513",
+        "facility_name": "Paşalimanı",
+        "facility_type": "marina",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.387374,
+          38.332543
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8376672515",
+        "facility_name": "Büyükliman",
+        "facility_type": "marina",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.385912,
+          38.248068
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8892999017",
+        "facility_name": "Biblos Resorts Alaçatı",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.302314,
+          38.325168
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9981533217",
+        "facility_name": "Horasan Boutique Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.385036,
+          38.252013
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10301163512",
+        "facility_name": "TAYU Beach of Palms",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.302265,
+          38.324655
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10735521844",
+        "facility_name": "Marin Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.302497,
+          38.32461
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10735521845",
+        "facility_name": "Rıdvan Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.304942,
+          38.324701
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10744900285",
+        "facility_name": "İpekyol Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.304968,
+          38.324516
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10744925979",
+        "facility_name": "Otel Tu Çeşme",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.354427,
+          38.310601
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10956691305",
+        "facility_name": "Mon Ilıca Otel By Taytanlı",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.400125,
+          38.331362
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10968615072",
+        "facility_name": "Gaia by the Sea",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.387004,
+          38.332736
+        ]
+      },
+      "properties": {
+        "osm_id": "node_11143087752",
+        "facility_name": "OSM Beach (Çeşme)",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.281819,
+          38.305647
+        ]
+      },
+      "properties": {
+        "osm_id": "node_11840526689",
+        "facility_name": "Dilaila Beach",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.374947,
+          38.282241
+        ]
+      },
+      "properties": {
+        "osm_id": "node_12086693169",
+        "facility_name": "Eldoris Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.378507,
+          38.246262
+        ]
+      },
+      "properties": {
+        "osm_id": "node_12811710627",
+        "facility_name": "COCOS THE CLUB",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.307612,
+          38.324512
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13070576071",
+        "facility_name": "Eflin House Boutique Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.379559,
+          38.28615
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13417695637",
+        "facility_name": "Bedirhan Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.379555,
+          38.286689
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13417707992",
+        "facility_name": "Asmalı Konak Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.297182,
+          38.328462
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13451140185",
+        "facility_name": "Tekke Plajı",
+        "facility_type": "beach",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.36046,
+          38.308868
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13833799479",
+        "facility_name": "Marge Butik Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.37802,
+          38.285719
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13834802914",
+        "facility_name": "La Rubina Alaçatı Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.305353,
+          38.327388
+        ]
+      },
+      "properties": {
+        "osm_id": "node_13871040555",
+        "facility_name": "Mai Otel",
+        "facility_type": "hotel",
+        "hub_name": "Çeşme",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.755277,
+          38.67041
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2831322849",
+        "facility_name": "Hotel Karacam",
+        "facility_type": "hotel",
+        "hub_name": "Foça",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.741474,
+          38.680845
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4940583025",
+        "facility_name": "Leon",
+        "facility_type": "hotel",
+        "hub_name": "Foça",
+        "province": "İzmir",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.279046,
+          36.851444
+        ]
+      },
+      "properties": {
+        "osm_id": "node_270976932",
+        "facility_name": "Netsel Marina Marmaris",
+        "facility_type": "marina",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.307737,
+          36.819447
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1002217357",
+        "facility_name": "Marmaris Yacht Marina A.Ş",
+        "facility_type": "marina",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.308347,
+          36.820385
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1158196569",
+        "facility_name": "OSM Marina (Marmaris-Gökova)",
+        "facility_type": "marina",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.284663,
+          36.844542
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1367538191",
+        "facility_name": "Marmaris Albatros Marina",
+        "facility_type": "marina",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.242701,
+          36.823464
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1406862577",
+        "facility_name": "Labranda Mares Marmaris",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.323712,
+          37.053023
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1706619646",
+        "facility_name": "Yücelen Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.292931,
+          36.818295
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1910041387",
+        "facility_name": "Adaköy Marina",
+        "facility_type": "marina",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.326131,
+          37.052229
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2085553358",
+        "facility_name": "ALA OTEL",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.253684,
+          36.849087
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2191609451",
+        "facility_name": "Soykan Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.328698,
+          37.053807
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736410",
+        "facility_name": "Palmiss Apart Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.327754,
+          37.052977
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736416",
+        "facility_name": "Hamle hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.325501,
+          37.051701
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736421",
+        "facility_name": "Caretta Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.329363,
+          37.053876
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736444",
+        "facility_name": "Yesil Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.329545,
+          37.053443
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736465",
+        "facility_name": "Tatil Apart",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.324578,
+          37.051718
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736511",
+        "facility_name": "Liman Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.324497,
+          37.051933
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736517",
+        "facility_name": "Feron Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.32432,
+          37.051821
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736524",
+        "facility_name": "Mevsim Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.323788,
+          37.052262
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736530",
+        "facility_name": "Erdem Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.323906,
+          37.052797
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736548",
+        "facility_name": "Jasmine Suites Akyaka",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.324146,
+          37.051783
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736561",
+        "facility_name": "Körfez Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.325973,
+          37.056889
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736731",
+        "facility_name": "Server Apart Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.325672,
+          37.057061
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736739",
+        "facility_name": "Ates Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.326314,
+          37.051508
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736759",
+        "facility_name": "Turkuaz Apart",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.327625,
+          37.051495
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736774",
+        "facility_name": "22 Riders Inn",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.333375,
+          37.05605
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2486546895",
+        "facility_name": "Ottoman Kanak",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.330479,
+          37.054766
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2486546902",
+        "facility_name": "Merve Han residence hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.325624,
+          37.055112
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2486546908",
+        "facility_name": "Huzur Han Apart",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.328397,
+          37.056984
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2486546946",
+        "facility_name": "Zara Konak",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.321767,
+          37.053567
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2487702285",
+        "facility_name": "Auka Otel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.327839,
+          37.059244
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2497603031",
+        "facility_name": "Orkide Apart Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.295834,
+          36.836688
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2893771134",
+        "facility_name": "Anerissa Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.255612,
+          36.844178
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2918326451",
+        "facility_name": "Asli Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.241795,
+          36.83359
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2937843729",
+        "facility_name": "Ideal Panorama",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.294876,
+          36.83663
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2967126817",
+        "facility_name": "Plaj - Beach",
+        "facility_type": "beach",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.296312,
+          36.836233
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2967228597",
+        "facility_name": "Çarıkçı Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.294677,
+          36.835934
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2968429987",
+        "facility_name": "Uçurtma Plajı",
+        "facility_type": "beach",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.298304,
+          36.835431
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2969864187",
+        "facility_name": "Missing Link",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.252174,
+          36.841797
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2993952999",
+        "facility_name": "Karen Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.252523,
+          36.842477
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2993953000",
+        "facility_name": "Blue Bays Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.250134,
+          36.840728
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2993953001",
+        "facility_name": "Green Nature Diamond",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.253336,
+          36.841625
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2993953002",
+        "facility_name": "Elegance Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.252977,
+          36.842588
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2993953003",
+        "facility_name": "Gold Kaya Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.251956,
+          36.841479
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2993953004",
+        "facility_name": "Sesin Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.255961,
+          36.843959
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3115482572",
+        "facility_name": "Malibu Beach Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.32389,
+          37.051645
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3164993375",
+        "facility_name": "Big Blue Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.231771,
+          36.80218
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3693814549",
+        "facility_name": "Miray Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.243011,
+          36.82805
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799695317",
+        "facility_name": "Monte Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.24162,
+          36.82792
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799695391",
+        "facility_name": "Grand Yazici Turban",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.241866,
+          36.816272
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799709932",
+        "facility_name": "Marmaris Park Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.242913,
+          36.819563
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799709933",
+        "facility_name": "Marmaris Palace",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.232752,
+          36.807593
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799713749",
+        "facility_name": "Sentido Sea star Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.233357,
+          36.807835
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799713750",
+        "facility_name": "Quadas",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.231352,
+          36.806234
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799716706",
+        "facility_name": "Marti Resort",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.231584,
+          36.805152
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799716707",
+        "facility_name": "Fortuna Beach",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.23181,
+          36.804375
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799717190",
+        "facility_name": "Marti La Perla",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.235111,
+          36.800232
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799723300",
+        "facility_name": "Munamar Beach Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.251152,
+          36.84148
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799733693",
+        "facility_name": "Sun Bay",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.255266,
+          36.845209
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799733694",
+        "facility_name": "Amore hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.257251,
+          36.846637
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799738415",
+        "facility_name": "Almena City Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.259238,
+          36.847889
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3799739071",
+        "facility_name": "Reis Maris Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Marmaris-Gökova",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.941378,
+          36.747937
+        ]
+      },
+      "properties": {
+        "osm_id": "node_345863895",
+        "facility_name": "D-Marin Göcek",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.925006,
+          36.749375
+        ]
+      },
+      "properties": {
+        "osm_id": "node_416869607",
+        "facility_name": "Club Marina Göcek",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.104355,
+          36.623226
+        ]
+      },
+      "properties": {
+        "osm_id": "node_537964877",
+        "facility_name": "Port of Fethiye",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.123129,
+          36.548399
+        ]
+      },
+      "properties": {
+        "osm_id": "node_695825638",
+        "facility_name": "Oba Motel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.110155,
+          36.659777
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775054800",
+        "facility_name": "Deniz",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.110659,
+          36.658496
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775054804",
+        "facility_name": "Mutlu",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.10883,
+          36.663347
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775158594",
+        "facility_name": "Bahar Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.108292,
+          36.664178
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775158601",
+        "facility_name": "Ibrahim Bay",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.108173,
+          36.664391
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775158609",
+        "facility_name": "Mendes",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.10849,
+          36.664792
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775158611",
+        "facility_name": "Mendes",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.108604,
+          36.663608
+        ]
+      },
+      "properties": {
+        "osm_id": "node_775158615",
+        "facility_name": "Area",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.100774,
+          36.622392
+        ]
+      },
+      "properties": {
+        "osm_id": "node_894227422",
+        "facility_name": "Yacht Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.944157,
+          36.752811
+        ]
+      },
+      "properties": {
+        "osm_id": "node_945330190",
+        "facility_name": "Swissotel Göcek",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.076467,
+          36.612741
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1422750648",
+        "facility_name": "Hillside Beach Club",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.112609,
+          36.555374
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1536425147",
+        "facility_name": "Meri Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.114945,
+          36.553284
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1536430097",
+        "facility_name": "Sugar Beach Club",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.946555,
+          36.754045
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1741581563",
+        "facility_name": "Mesken Otel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.108436,
+          36.663914
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1759579627",
+        "facility_name": "rosarybeach",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.139561,
+          36.570959
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1800486035",
+        "facility_name": "OSM Hotel (Fethiye-Göcek)",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.110356,
+          36.65934
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1893009428",
+        "facility_name": "Manaspark",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.110109,
+          36.659896
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1900502609",
+        "facility_name": "Şişmek",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.110049,
+          36.660083
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1901042836",
+        "facility_name": "Hotel Berlin",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.109952,
+          36.66021
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1904706872",
+        "facility_name": "Er-Öz",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.09812,
+          36.682488
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1926140003",
+        "facility_name": "Nazar Garden",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.112846,
+          36.660153
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1926269771",
+        "facility_name": "Orient Resort Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.099802,
+          36.625138
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2084529717",
+        "facility_name": "Ece Marina",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.932775,
+          36.754545
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2176859686",
+        "facility_name": "Marintürk Göcek Village",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.107749,
+          36.622712
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147325",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.120935,
+          36.636609
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147329",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.120833,
+          36.640464
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147332",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.09266,
+          36.621266
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147343",
+        "facility_name": "Yes Marina",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.105551,
+          36.623332
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147346",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.111075,
+          36.659144
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147356",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.111546,
+          36.62334
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147362",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.098666,
+          36.622404
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147367",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.114884,
+          36.653765
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2209147398",
+        "facility_name": "OSM Marina (Fethiye-Göcek)",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.048103,
+          36.688912
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2295805907",
+        "facility_name": "Yonca Lodge",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.109357,
+          36.661005
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2311533059",
+        "facility_name": "Nil Bar",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.125248,
+          36.55205
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2449082795",
+        "facility_name": "Dorian Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.938978,
+          36.755966
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2463696500",
+        "facility_name": "A B Home Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.94053,
+          36.754899
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2463696553",
+        "facility_name": "Only Blue Rhapsody",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.940662,
+          36.754891
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2463696569",
+        "facility_name": "Only Blue Mansion",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.941354,
+          36.75474
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2463696584",
+        "facility_name": "DanLin Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.114162,
+          36.623974
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2476440104",
+        "facility_name": "Hotel Mara Palace",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.940378,
+          36.755059
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2482736403",
+        "facility_name": "Ünlü Otel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.101518,
+          36.621973
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2494714878",
+        "facility_name": "Yildirim Guesthouse",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.142424,
+          36.571747
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2494714879",
+        "facility_name": "Yunus Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.125234,
+          36.551054
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2714522557",
+        "facility_name": "Blue Lagoon",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.104198,
+          36.67532
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2923137639",
+        "facility_name": "Pasham Residence",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.104648,
+          36.675526
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2923140195",
+        "facility_name": "Diana Residence",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.122476,
+          36.549869
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2972806366",
+        "facility_name": "Ata lagoon",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.092708,
+          36.619761
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3073558656",
+        "facility_name": "Duygu Pension",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.118388,
+          36.622104
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3122695566",
+        "facility_name": "OSM Hotel (Fethiye-Göcek)",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.150346,
+          36.579374
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3138925851",
+        "facility_name": "THE GREEN VALLEY HOTEL",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.087926,
+          36.576522
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3144176065",
+        "facility_name": "Muzzy's Place",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.098476,
+          36.58272
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3655947795",
+        "facility_name": "Guest House",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.940287,
+          36.751811
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3658056585",
+        "facility_name": "Municipality Marina",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.938827,
+          36.753909
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3658056586",
+        "facility_name": "Skopea Marina Göcek",
+        "facility_type": "marina",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.105812,
+          36.670382
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3658056589",
+        "facility_name": "Vanilla Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.944061,
+          36.752504
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3905960880",
+        "facility_name": "D-Resort Göcek",
+        "facility_type": "hotel",
+        "hub_name": "Fethiye-Göcek",
+        "province": "Muğla",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.609139,
+          36.190898
+        ]
+      },
+      "properties": {
+        "osm_id": "node_27147064",
+        "facility_name": "Shark Sculpture",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638248,
+          36.199306
+        ]
+      },
+      "properties": {
+        "osm_id": "node_355965788",
+        "facility_name": "Sardunya Otel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.590575,
+          36.151977
+        ]
+      },
+      "properties": {
+        "osm_id": "node_956870820",
+        "facility_name": "Eurobank",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.645144,
+          36.197122
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1374090012",
+        "facility_name": "Hotel Lavilla",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.628582,
+          36.206106
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1790336903",
+        "facility_name": "Kas Marina",
+        "facility_type": "marina",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.847405,
+          36.196085
+        ]
+      },
+      "properties": {
+        "osm_id": "node_1822037335",
+        "facility_name": "OSM Marina (Kaş-Kekova)",
+        "facility_type": "marina",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.595106,
+          36.194504
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2295538572",
+        "facility_name": "Club Barbarossa",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.589413,
+          36.185043
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2880213779",
+        "facility_name": "Hotel Cachet",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.593282,
+          36.194194
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2880232629",
+        "facility_name": "Lukka Exclusive Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.644712,
+          36.197681
+        ]
+      },
+      "properties": {
+        "osm_id": "node_2955400233",
+        "facility_name": "Hotel Likya",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.594898,
+          36.187738
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3639493580",
+        "facility_name": "Hadrian Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.589045,
+          36.150861
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3790443936",
+        "facility_name": "Poseidon",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.591088,
+          36.152313
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3790443938",
+        "facility_name": "Megisti Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.628708,
+          36.154191
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3791325250",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.628018,
+          36.155056
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3791325251",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.627057,
+          36.155763
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3791325805",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.627132,
+          36.152282
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3791325806",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.642943,
+          36.183532
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3798223436",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.643456,
+          36.180463
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3798227765",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.609956,
+          36.190094
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3798229477",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.64406,
+          36.182353
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3798229484",
+        "facility_name": "OSM Dive_Center (Kaş-Kekova)",
+        "facility_type": "dive_center",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.644424,
+          36.197326
+        ]
+      },
+      "properties": {
+        "osm_id": "node_3824723563",
+        "facility_name": "Hotel Ferah",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.646288,
+          36.196794
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4080344208",
+        "facility_name": "Hotel Belinda",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.645102,
+          36.197035
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4080344209",
+        "facility_name": "Hotel Linda Beach",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.645042,
+          36.173943
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4252401091",
+        "facility_name": "la moda",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.639604,
+          36.204634
+        ]
+      },
+      "properties": {
+        "osm_id": "node_4485698397",
+        "facility_name": "Saylam Suites",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.646052,
+          36.196618
+        ]
+      },
+      "properties": {
+        "osm_id": "node_5602335521",
+        "facility_name": "Medusa Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.721038,
+          36.163503
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6456025596",
+        "facility_name": "OSM Beach (Kaş-Kekova)",
+        "facility_type": "beach",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.644537,
+          36.197861
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6903049335",
+        "facility_name": "Nur Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.644445,
+          36.197905
+        ]
+      },
+      "properties": {
+        "osm_id": "node_6909330709",
+        "facility_name": "Linda Beach",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.659348,
+          36.226593
+        ]
+      },
+      "properties": {
+        "osm_id": "node_7864994885",
+        "facility_name": "3 Oda Konukevi",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638789,
+          36.199111
+        ]
+      },
+      "properties": {
+        "osm_id": "node_7944114986",
+        "facility_name": "Yali Pansion",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.637824,
+          36.200339
+        ]
+      },
+      "properties": {
+        "osm_id": "node_7966865685",
+        "facility_name": "Hilal pansiyon",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.709335,
+          36.16005
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8274265218",
+        "facility_name": "Habesa Pansyion",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.639413,
+          36.201
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8732094732",
+        "facility_name": "Bilgin Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.593097,
+          36.191871
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8947266776",
+        "facility_name": "Arpia Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.591756,
+          36.190926
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8948470294",
+        "facility_name": "Atalante Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.592326,
+          36.191431
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8948470295",
+        "facility_name": "Peninsula Gardens Hotel - Adults Only",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.596795,
+          36.193417
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8948470297",
+        "facility_name": "Villa Canada Kaş",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.596481,
+          36.193916
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8948559356",
+        "facility_name": "Club Capa Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.593585,
+          36.193681
+        ]
+      },
+      "properties": {
+        "osm_id": "node_8948559357",
+        "facility_name": "Mavilim Otel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.637654,
+          36.200784
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9091697300",
+        "facility_name": "Ani Motel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.595427,
+          36.19283
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9204692918",
+        "facility_name": "Antiphellos club",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.650857,
+          36.234619
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9470923217",
+        "facility_name": "OSM Hotel (Kaş-Kekova)",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638493,
+          36.202483
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9580718799",
+        "facility_name": "KEKOVA OTEL",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638868,
+          36.201988
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9621681962",
+        "facility_name": "neva",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.670235,
+          36.239429
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9653602267",
+        "facility_name": "Bademlique Stone House",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.640916,
+          36.20054
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9667311217",
+        "facility_name": "Luff Suites",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638306,
+          36.200708
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9709472917",
+        "facility_name": "Puya",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.642845,
+          36.199617
+        ]
+      },
+      "properties": {
+        "osm_id": "node_9997688617",
+        "facility_name": "Smyrna Uzunçarşı",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.639569,
+          36.203287
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10115636717",
+        "facility_name": "Kas Artemis Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.639504,
+          36.200707
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10178009386",
+        "facility_name": "Luff Boutique",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.644118,
+          36.198249
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10701847273",
+        "facility_name": "Habesos",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.594496,
+          36.187646
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10789787955",
+        "facility_name": "Villa Divo deluxe",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.640936,
+          36.20257
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10789787961",
+        "facility_name": "Uğur Otel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.860886,
+          36.190421
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10792916397",
+        "facility_name": "Hobby House",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.900132,
+          36.232781
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10792916400",
+        "facility_name": "Likya Yolu Palas Hotel",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.87776,
+          36.235775
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10792975891",
+        "facility_name": "Hoyran Wedre",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.643753,
+          36.200367
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10822811505",
+        "facility_name": "OSM Hotel (Kaş-Kekova)",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.709347,
+          36.160059
+        ]
+      },
+      "properties": {
+        "osm_id": "node_10955596806",
+        "facility_name": "OSM Hotel (Kaş-Kekova)",
+        "facility_type": "hotel",
+        "hub_name": "Kaş-Kekova",
+        "province": "Antalya",
+        "data_source": "real"
+      }
+    }
+  ]
+}

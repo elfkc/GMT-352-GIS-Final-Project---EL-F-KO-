@@ -1,0 +1,4290 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-21T17:54:34Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/27597198",
+      "properties": {
+        "@id": "node/27597198",
+        "name": "Falez Halk",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7568055,
+          36.8468645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27654144",
+      "properties": {
+        "@id": "node/27654144",
+        "name": "Hüseyin Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2635645,
+          36.9645769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27654958",
+      "properties": {
+        "@id": "node/27654958",
+        "name": "Koca Burun",
+        "natural": "cape",
+        "wikidata": "Q34971802"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3028116,
+          36.9570702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27665473",
+      "properties": {
+        "@id": "node/27665473",
+        "name": "Turanlı Burun",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3983064,
+          36.7851627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27665620",
+      "properties": {
+        "@id": "node/27665620",
+        "name": "Gaca Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.4245071,
+          36.8384919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27665904",
+      "properties": {
+        "@id": "node/27665904",
+        "name": "Kütük Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.313906,
+          36.7954561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27671576",
+      "properties": {
+        "@id": "node/27671576",
+        "name": "Bozan Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.921509,
+          36.742153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27679371",
+      "properties": {
+        "@id": "node/27679371",
+        "name": "Deveboynu Burnu",
+        "natural": "cape",
+        "source": "PGS",
+        "wikidata": "Q5034748",
+        "wikipedia": "tr:Deveboynu Burnu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3627746,
+          36.685692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27679755",
+      "properties": {
+        "@id": "node/27679755",
+        "name": "Atabol Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9638818,
+          36.6781007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27685986",
+      "properties": {
+        "@id": "node/27685986",
+        "name": "Kurtoğlu Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8460107,
+          36.5886032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27686330",
+      "properties": {
+        "@id": "node/27686330",
+        "name": "Gökçe Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0886853,
+          36.5824222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27688478",
+      "properties": {
+        "@id": "node/27688478",
+        "name": "Karaburun",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9787373,
+          36.5536008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27689012",
+      "properties": {
+        "@id": "node/27689012",
+        "name": "Kızıl Burun",
+        "natural": "cape",
+        "source": "PGS",
+        "wikidata": "Q34963356"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9565189,
+          36.6010366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27694066",
+      "properties": {
+        "@id": "node/27694066",
+        "int_name": "Cazzuni",
+        "name": "Κατσούνι",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7247282,
+          36.2815321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27695206",
+      "properties": {
+        "@id": "node/27695206",
+        "ele": "0",
+        "int_name": "Armenistis",
+        "name": "Αρμενιστής",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6844279,
+          36.1558732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27695632",
+      "properties": {
+        "@id": "node/27695632",
+        "name": "Ακρ. Κοπριά",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8129763,
+          36.2745414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27696325",
+      "properties": {
+        "@id": "node/27696325",
+        "name": "Αγιος Αιμιλιανός",
+        "name:el": "Αγιος Αιμιλιανός",
+        "name:en": "Cape St. Emilianos",
+        "natural": "cape",
+        "source": "PGS",
+        "wikidata": "Q25164312",
+        "wikimedia_commons": "Category:Cape Agios Aimilianos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0999014,
+          36.1041292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27696337",
+      "properties": {
+        "@id": "node/27696337",
+        "name": "Ακρ. Σουμάνι",
+        "name:el": "Ακρ. Σουμάνι",
+        "name:en": "Cape Soumani",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0966459,
+          36.0997467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27696540",
+      "properties": {
+        "@id": "node/27696540",
+        "name": "Ακρ. Γκίνας",
+        "name:el": "Ακρ. Γκίνας",
+        "name:en": "Cape Ginas",
+        "natural": "cape",
+        "source": "PGS",
+        "wikidata": "Q106506041",
+        "wikimedia_commons": "Category:Cape Lindos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0861185,
+          36.0538369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27704990",
+      "properties": {
+        "@id": "node/27704990",
+        "alt_name": "Dökükbaşı Burnu",
+        "name": "İblis Burnu",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0086943,
+          36.5436422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27716677",
+      "properties": {
+        "@id": "node/27716677",
+        "name": "Gata Burnu",
+        "natural": "cape",
+        "wikidata": "Q34895531"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6312578,
+          36.1693032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27717265",
+      "properties": {
+        "@id": "node/27717265",
+        "name": "Άκρα Λιμενάρι",
+        "name:el": "Άκρα Λιμενάρι",
+        "name:en": "Cape Limenari",
+        "natural": "cape",
+        "source": "PGS",
+        "wikidata": "Q25118230"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.573626,
+          36.1533749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/27717419",
+      "properties": {
+        "@id": "node/27717419",
+        "name": "Ακρωτήριο Μικρού Νίφτη",
+        "name:el": "Ακρωτήριο Μικρού Νίφτη",
+        "name:en": "Mikro Niftis promontory",
+        "name:es": "Promontorio de Microniftis",
+        "natural": "cape",
+        "source": "PGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5998978,
+          36.1487739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32045979",
+      "properties": {
+        "@id": "node/32045979",
+        "name": "Kara Burun",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3606095,
+          38.6596254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32047437",
+      "properties": {
+        "@id": "node/32047437",
+        "name": "Karataş Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3851785,
+          38.3493489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32055111",
+      "properties": {
+        "@id": "node/32055111",
+        "name": "Kalem Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3446085,
+          38.3337277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32055963",
+      "properties": {
+        "@id": "node/32055963",
+        "name": "Karaabdullah Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2357886,
+          38.2648996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32056243",
+      "properties": {
+        "@id": "node/32056243",
+        "name": "Bozalan Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3893055,
+          38.2240095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32135730",
+      "properties": {
+        "@id": "node/32135730",
+        "name": "Teke Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5924128,
+          38.1031889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/32169435",
+      "properties": {
+        "@id": "node/32169435",
+        "name": "Aslan Burnu",
+        "natural": "cape",
+        "wikidata": "Q34800264"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7399129,
+          38.7414595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/92525594",
+      "properties": {
+        "@id": "node/92525594",
+        "name": "Aktur D Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3684029,
+          37.0236982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/143852019",
+      "properties": {
+        "@id": "node/143852019",
+        "alt_name": "Kumburnu",
+        "name": "Kum Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6311232,
+          38.4628901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/260581347",
+      "properties": {
+        "@id": "node/260581347",
+        "int_name": "Anthony Quinn Bay",
+        "name": "Όρμος Βαγίων (Άντονυ Κουίν)",
+        "name:de": "Anthony-Quinn-Bucht",
+        "name:el": "Όρμος Βαγίων (Άντονυ Κουίν)",
+        "name:en": "Anthony Quinn Bay",
+        "natural": "bay",
+        "seamark:anchorage:category": "small_craft",
+        "seamark:name": "Anthony Quinn Bay",
+        "seamark:type": "anchorage",
+        "wikidata": "Q572654",
+        "wikipedia": "de:Anthony-Quinn-Bucht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2102054,
+          36.3223721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/260581563",
+      "properties": {
+        "@id": "node/260581563",
+        "int_name": "Ladiko Bay",
+        "name": "Λαδικό Κόλπος",
+        "name:de": "Ladiko Bucht",
+        "name:el": "Λαδικό Κόλπος",
+        "name:en": "Ladiko Bay",
+        "natural": "bay",
+        "wikidata": "Q106309466"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2071618,
+          36.320258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/266393378",
+      "properties": {
+        "@id": "node/266393378",
+        "created_by": "JOSM",
+        "name": "Ormos Meloi",
+        "natural": "bay",
+        "wikidata": "Q25018079"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5560289,
+          37.3307684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/268603507",
+      "properties": {
+        "@id": "node/268603507",
+        "alt_name": "Βρωμόλιθος",
+        "name": "Βρομόλιθος",
+        "name:el": "Βρομόλιθος",
+        "name:en": "Vromolithos",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8598566,
+          37.1440586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/268603508",
+      "properties": {
+        "@id": "node/268603508",
+        "name": "Όρμος Βρωμολίθου",
+        "name:el": "Όρμος Βρωμολίθου",
+        "name:en": "Vromolithos bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8648187,
+          37.1453695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/303614091",
+      "properties": {
+        "@id": "node/303614091",
+        "name": "Ακρωτήρι Γατίτσα",
+        "name:de": "Kap Gatitsa",
+        "name:el": "Ακρωτήρι Γατίτσα",
+        "name:en": "Cape Gatitsa",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0651202,
+          37.712283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/310987919",
+      "properties": {
+        "@id": "node/310987919",
+        "name": "Esmeralda",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8808653,
+          36.1928743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/310987921",
+      "properties": {
+        "@id": "node/310987921",
+        "name": "Kekova Körfezi",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8749024,
+          36.1885142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/310987923",
+      "properties": {
+        "@id": "node/310987923",
+        "name": "Burç Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8892568,
+          36.1999377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/388551447",
+      "properties": {
+        "@id": "node/388551447",
+        "name": "S.A.R.C.E.D.",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6953982,
+          36.7017367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416670867",
+      "properties": {
+        "@id": "node/416670867",
+        "name": "Όρμος Βαθύ",
+        "name:el": "Όρμος Βαθύ",
+        "name:en": "Vathys Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0364338,
+          36.9742509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416699705",
+      "properties": {
+        "@id": "node/416699705",
+        "name": "Όρμος Καμάρι",
+        "name:ceb": "Órmos Kamári",
+        "name:de": "Kamari Bucht",
+        "name:el": "Όρμος Καμάρι",
+        "name:en": "Kamari Bay",
+        "natural": "bay",
+        "wikidata": "Q25053881"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9791957,
+          36.7417565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416699712",
+      "properties": {
+        "@id": "node/416699712",
+        "name": "Όρμος Λιναριάς",
+        "name:el": "Ormos Λιναριάς",
+        "natural": "bay",
+        "wikidata": "Q25019568"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9206166,
+          36.9706813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416699714",
+      "properties": {
+        "@id": "node/416699714",
+        "name": "Όρμος Βλυχάδια",
+        "name:el": "Ormos Βλυχάδια",
+        "name:en": "Vlychadia Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9655989,
+          36.9291046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416699716",
+      "properties": {
+        "@id": "node/416699716",
+        "name": "Όρμος Καλύμνου",
+        "name:el": "Όρμος Καλύμνου",
+        "name:en": "Kalymnos Bay",
+        "natural": "bay",
+        "wikidata": "Q25053441"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9964606,
+          36.9451265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416704554",
+      "properties": {
+        "@id": "node/416704554",
+        "int_name": "Gournes",
+        "name": "Γούρνες",
+        "name:prefix": "Όρμος",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8053025,
+          37.1439419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416704557",
+      "properties": {
+        "@id": "node/416704557",
+        "name": "Όρμος Παντελίου",
+        "name:el": "Όρμος Παντελίου",
+        "name:en": "Panteli bay",
+        "natural": "bay",
+        "wikidata": "Q25006214"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8761469,
+          37.1479201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/416704559",
+      "properties": {
+        "@id": "node/416704559",
+        "int_name": "Partheni",
+        "name": "Παρθένι",
+        "name:prefix": "Όρμος",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7915379,
+          37.1942159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/422949033",
+      "properties": {
+        "@id": "node/422949033",
+        "name": "Tropical Beach",
+        "natural": "beach",
+        "nudism": "permissive",
+        "url": "http://www.naturistholiday.info/Greece/1704/Tropical_Beach.aspx"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1231743,
+          36.7655858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/497589541",
+      "properties": {
+        "@id": "node/497589541",
+        "int_name": "Ormos Agios Georgios",
+        "name": "Όρμος Αγίου Γεοργίου",
+        "natural": "bay",
+        "seamark:type": "anchor_berth",
+        "waterway:sign": "anchor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9663716,
+          37.457482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/840702656",
+      "properties": {
+        "@id": "node/840702656",
+        "name": "Movenpick Plaj",
+        "natural": "beach",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3718357,
+          37.0227537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/840703687",
+      "properties": {
+        "@id": "node/840703687",
+        "name": "D Plaji",
+        "natural": "beach",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3714066,
+          37.0224453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/894052795",
+      "properties": {
+        "@id": "node/894052795",
+        "name": "Nirva",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.675443,
+          36.699276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/987779738",
+      "properties": {
+        "@id": "node/987779738",
+        "name": "Kille Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8781556,
+          36.6994859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1002217238",
+      "properties": {
+        "@id": "node/1002217238",
+        "name": "İnce Burun",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2668805,
+          36.8137206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1002217275",
+      "properties": {
+        "@id": "node/1002217275",
+        "name": "Çaycağız Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2965483,
+          36.7334989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1344363581",
+      "properties": {
+        "@id": "node/1344363581",
+        "name": "Selimiye Koyu",
+        "name:ru": "Бухта Селимие",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1035355,
+          36.7211086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1344364242",
+      "properties": {
+        "@id": "node/1344364242",
+        "name": "Yeşilova Körfezi",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0061928,
+          36.6353397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1345105581",
+      "properties": {
+        "@id": "node/1345105581",
+        "name": "Datça Körfezi",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7351312,
+          36.7276747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1373503733",
+      "properties": {
+        "@id": "node/1373503733",
+        "name": "Kadirga Burnu",
+        "natural": "cape",
+        "source": "PGS",
+        "wikidata": "Q34953053"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3034857,
+          36.7304075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1462334163",
+      "properties": {
+        "@id": "node/1462334163",
+        "name": "Μικρό Λιμανάκι",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9635464,
+          36.7741073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1713240345",
+      "properties": {
+        "@id": "node/1713240345",
+        "name": "Finike Belediyesi Kadınlar Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1504135,
+          36.2832636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1806389023",
+      "properties": {
+        "@id": "node/1806389023",
+        "int_name": "Lindos Bay",
+        "name": "Όρμος Λίνδου",
+        "name:de": "Bucht von Lindos",
+        "name:el": "Όρμος Λίνδου",
+        "name:en": "Lindos Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0877857,
+          36.0961505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1806389029",
+      "properties": {
+        "@id": "node/1806389029",
+        "int_name": "St. Paul's Bay",
+        "name": "Λιμανάκι Αγίου Παύλου",
+        "name:cs": "záliv svatého Pavla",
+        "name:de": "Apostel Paulus Bucht",
+        "name:el": "Λιμανάκι Αγίου Παύλου",
+        "name:en": "St. Paul's Bay",
+        "name:it": "Porto Grande",
+        "natural": "bay",
+        "short_name:de": "Paulusbucht",
+        "wikidata": "Q15058692"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0881595,
+          36.0864586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1815705687",
+      "properties": {
+        "@id": "node/1815705687",
+        "name": "Tuzla Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6246176,
+          38.5313385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1821318417",
+      "properties": {
+        "@id": "node/1821318417",
+        "name": "Oasis Beach",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2351476,
+          36.3746709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824082982",
+      "properties": {
+        "@id": "node/1824082982",
+        "int_name": "Nanou",
+        "name": "Νανού",
+        "natural": "bay",
+        "wikidata": "Q25016599"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8620113,
+          36.5819327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824082983",
+      "properties": {
+        "@id": "node/1824082983",
+        "int_name": "Agia Marina",
+        "name": "Αγία Μαρίνα",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.871281,
+          36.6237573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824082984",
+      "properties": {
+        "@id": "node/1824082984",
+        "name": "Όρμος Τολιού",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7970225,
+          36.6216683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824082985",
+      "properties": {
+        "@id": "node/1824082985",
+        "int_name": "Pedi",
+        "name": "Πέδιου",
+        "natural": "bay",
+        "wikidata": "Q25006422"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8583635,
+          36.614974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824082986",
+      "properties": {
+        "@id": "node/1824082986",
+        "int_name": "Marathountas",
+        "name": "Μαραθούντας",
+        "natural": "bay",
+        "wikidata": "Q25018946"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8654445,
+          36.5670095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1824082987",
+      "properties": {
+        "@id": "node/1824082987",
+        "int_name": "Emporiou",
+        "name": "Εμπορειού",
+        "name:prefix": "Όρμος",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8182328,
+          36.6239752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1826785486",
+      "properties": {
+        "@id": "node/1826785486",
+        "name": "Kızıl Burun",
+        "natural": "cape",
+        "wikidata": "Q34963420"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9505698,
+          38.9344302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1836215588",
+      "properties": {
+        "@id": "node/1836215588",
+        "int_name": "Kasaro",
+        "name": "Κάσαρο",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.706868,
+          36.1202297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1886660545",
+      "properties": {
+        "@id": "node/1886660545",
+        "name": "Muinzafer Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.705214,
+          38.5433692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1886660561",
+      "properties": {
+        "@id": "node/1886660561",
+        "name": "İsareis Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6977257,
+          38.5471606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1886802541",
+      "properties": {
+        "@id": "node/1886802541",
+        "name": "Arpacık Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7668307,
+          38.4552504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1917314049",
+      "properties": {
+        "@id": "node/1917314049",
+        "name": "Ακρωτήριο Πουνέντη",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5597743,
+          36.1215387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1917314568",
+      "properties": {
+        "@id": "node/1917314568",
+        "name": "Ακ. Καρύδια",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5958053,
+          36.1367884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1917315011",
+      "properties": {
+        "@id": "node/1917315011",
+        "name": "Ακ. Μεγάλος Νίφτης",
+        "name:el": "Ακ. Μεγάλος Νίφτης",
+        "name:en": "Megalos Niftis C.",
+        "name:es": "Cabo Gran Niftis",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6068236,
+          36.1459665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1917317107",
+      "properties": {
+        "@id": "node/1917317107",
+        "name": "Ακ. Άγιος Στέφανος",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.59869,
+          36.1658581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1936286534",
+      "properties": {
+        "@id": "node/1936286534",
+        "name": "Nemrut Körfezi",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9304008,
+          38.7640923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2360566236",
+      "properties": {
+        "@id": "node/2360566236",
+        "name": "Cape Ayios Minas",
+        "natural": "cape",
+        "note": "location tentative, need confirming",
+        "old_name": "Mylantion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9154852,
+          36.3423313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2376238893",
+      "properties": {
+        "@id": "node/2376238893",
+        "int_name": "Fokia Bay",
+        "name": "Όρμος Φώκια",
+        "name:de": "Fokia Bucht",
+        "name:el": "Όρμος Φώκια",
+        "name:en": "Fokia Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0662882,
+          36.0632625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2404614055",
+      "properties": {
+        "@id": "node/2404614055",
+        "name": "Akburun",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5619436,
+          38.6020134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2404614056",
+      "properties": {
+        "@id": "node/2404614056",
+        "name": "Akbük Kuyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5619044,
+          38.6007988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2404889820",
+      "properties": {
+        "@id": "node/2404889820",
+        "name": "Kanlıkaya Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4728358,
+          38.6748322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2404889821",
+      "properties": {
+        "@id": "node/2404889821",
+        "name": "Kömür Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4171028,
+          38.6805814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2405060800",
+      "properties": {
+        "@id": "node/2405060800",
+        "name": "Tuzla Koyu",
+        "natural": "bay",
+        "wikidata": "Q49394268"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4113454,
+          38.4934915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2405061103",
+      "properties": {
+        "@id": "node/2405061103",
+        "name": "Kiraz Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4501149,
+          38.4246222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2405065447",
+      "properties": {
+        "@id": "node/2405065447",
+        "name": "Azmak Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3893069,
+          38.5056943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2405069096",
+      "properties": {
+        "@id": "node/2405069096",
+        "alt_name": "Teke Burnu",
+        "name": "Çolak Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3948843,
+          38.4452318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2456801962",
+      "properties": {
+        "@id": "node/2456801962",
+        "name": "Koca Burun",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5756011,
+          36.9842012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2488655332",
+      "properties": {
+        "@id": "node/2488655332",
+        "name": "Koyunbaba Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.249579,
+          37.0832834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2488659691",
+      "properties": {
+        "@id": "node/2488659691",
+        "name": "Gümüşlük Koyu",
+        "name:en": "Bay of Gümüşlük",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.233305,
+          37.0565725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2501839796",
+      "properties": {
+        "@id": "node/2501839796",
+        "name": "Βόδι",
+        "natural": "cape",
+        "wikidata": "Q122984172"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2476283,
+          36.3868409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2518835266",
+      "properties": {
+        "@id": "node/2518835266",
+        "name": "Εφέσου Κόλπος",
+        "name:el": "Εφέσου Κόλπος",
+        "natural": "bay",
+        "wikidata": "Q5617575",
+        "wikimedia_commons": "Category:Gulf of Kuşadası",
+        "wikipedia": "el:Κόλπος Εφέσου"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.086347,
+          37.855511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2630689735",
+      "properties": {
+        "@id": "node/2630689735",
+        "name": "Bozburnu Liman",
+        "natural": "bay",
+        "source": "http://www.geonames.org/320707/bozburnu-liman.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0494743,
+          36.6840562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2967126817",
+      "properties": {
+        "@id": "node/2967126817",
+        "name": "Plaj - Beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2948758,
+          36.8366298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2968429987",
+      "properties": {
+        "@id": "node/2968429987",
+        "name": "Uçurtma Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2946768,
+          36.8359339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3024413262",
+      "properties": {
+        "@id": "node/3024413262",
+        "int_name": "Agios Georgios Bay",
+        "name": "Όρμος Αγίου Γεωργίου",
+        "name:el": "Όρμος Αγίου Γεωργίου",
+        "name:en": "Agios Georgios Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8735415,
+          36.5978444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140324801",
+      "properties": {
+        "@id": "node/3140324801",
+        "name": "Baklabükü Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2890661,
+          36.7494168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3598233864",
+      "properties": {
+        "@id": "node/3598233864",
+        "name": "Larissa Inn Beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5677304,
+          36.554679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3641042775",
+      "properties": {
+        "@id": "node/3641042775",
+        "name": "Meteor Plajı",
+        "name:en": "Meteor Beach",
+        "natural": "beach",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2775082,
+          36.9645289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3641045643",
+      "properties": {
+        "@id": "node/3641045643",
+        "name": "Akçabük Sahili",
+        "name:tr": "Akçabük Sahili",
+        "natural": "beach",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2845867,
+          36.9663913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3706764707",
+      "properties": {
+        "@id": "node/3706764707",
+        "name": "Sandy Beach Club",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3734493,
+          38.2396627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3718604137",
+      "properties": {
+        "@id": "node/3718604137",
+        "name": "Çido Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0435913,
+          36.7959938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3772028487",
+      "properties": {
+        "@id": "node/3772028487",
+        "name": "Tilkicik Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3060226,
+          37.1265601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3905990306",
+      "properties": {
+        "@id": "node/3905990306",
+        "name": "D-Marin Didim The Blue Point Beach Club",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2619701,
+          37.3386677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4287960592",
+      "properties": {
+        "@id": "node/4287960592",
+        "name": "Akbük Halk Plajı",
+        "name:en": "Akbük Public Beach",
+        "name:tr": "Akbük Halk Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4319164,
+          37.381754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4807055949",
+      "properties": {
+        "@id": "node/4807055949",
+        "alt_name:cs": "Antalijský záliv",
+        "name": "Antalya Körfezi",
+        "name:az": "Antalya körfəzi",
+        "name:ca": "Pamphylius Sinus",
+        "name:cs": "Antalyjský záliv",
+        "name:de": "Golf von Antalya",
+        "name:en": "Gulf of Antalya",
+        "name:es": "Golfo de Antalya",
+        "name:eu": "Antalyako golkoa",
+        "name:fr": "Golfe d'Antalya",
+        "name:gl": "Pamphylius Sinus",
+        "name:ku": "Kendava Antalyayê",
+        "name:lt": "Antalijos įlanka",
+        "name:mk": "Анталиски Залив",
+        "name:nn": "Antalyabukta",
+        "name:no": "Antalyabukta",
+        "name:pt": "Golfo de Antália",
+        "name:ru": "Анталья",
+        "name:sk": "Antalyjský záliv",
+        "name:tr": "Antalya Körfezi",
+        "name:zh": "安塔利亞灣",
+        "natural": "bay",
+        "wikidata": "Q81598",
+        "wikimedia_commons": "Category:Gulf of Antalya",
+        "wikipedia": "tr:Antalya Körfezi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31,
+          36.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886207793",
+      "properties": {
+        "@id": "node/4886207793",
+        "name": "Boynuzbükü Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9011131,
+          36.7110989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886207794",
+      "properties": {
+        "@id": "node/4886207794",
+        "name": "Taşyaka Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8680786,
+          36.695257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886207795",
+      "properties": {
+        "@id": "node/4886207795",
+        "name": "Sıralıbük Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8636313,
+          36.6769885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886226258",
+      "properties": {
+        "@id": "node/4886226258",
+        "name": "Küçük Sarsala Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8527434,
+          36.6589721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886226259",
+      "properties": {
+        "@id": "node/4886226259",
+        "name": "Hamam Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8585574,
+          36.6463505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886226260",
+      "properties": {
+        "@id": "node/4886226260",
+        "name": "Yavansu Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8735941,
+          36.6389297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886226261",
+      "properties": {
+        "@id": "node/4886226261",
+        "name": "Kurşunlu Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8901502,
+          36.647481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240503",
+      "properties": {
+        "@id": "node/4886240503",
+        "name": "Körmenli Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8775164,
+          36.6238162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240504",
+      "properties": {
+        "@id": "node/4886240504",
+        "name": "Küçükağa Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8698083,
+          36.6200312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240505",
+      "properties": {
+        "@id": "node/4886240505",
+        "name": "Büyükağa Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8688001,
+          36.6177601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240506",
+      "properties": {
+        "@id": "node/4886240506",
+        "name": "Cavcav Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8278386,
+          36.6110116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240507",
+      "properties": {
+        "@id": "node/4886240507",
+        "name": "Güngörmez Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8358819,
+          36.6294653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240508",
+      "properties": {
+        "@id": "node/4886240508",
+        "name": "Gökgemiler Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8424209,
+          36.6390401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240509",
+      "properties": {
+        "@id": "node/4886240509",
+        "name": "Lakoz Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8177869,
+          36.6579978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886240510",
+      "properties": {
+        "@id": "node/4886240510",
+        "name": "Alayurt Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8026592,
+          36.6688933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886246744",
+      "properties": {
+        "@id": "node/4886246744",
+        "name": "Tehnelli Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9776503,
+          36.7243885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886246745",
+      "properties": {
+        "@id": "node/4886246745",
+        "name": "Karakum Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9856827,
+          36.7188485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886246746",
+      "properties": {
+        "@id": "node/4886246746",
+        "name": "Günlüklü Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0153061,
+          36.7104305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886477805",
+      "properties": {
+        "@id": "node/4886477805",
+        "name": "Kesmeli Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0780302,
+          36.6322603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886477806",
+      "properties": {
+        "@id": "node/4886477806",
+        "name": "Kalemyel Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0693832,
+          36.6174661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886477807",
+      "properties": {
+        "@id": "node/4886477807",
+        "name": "Pınaraltı Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0542596,
+          36.6166047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886477808",
+      "properties": {
+        "@id": "node/4886477808",
+        "name": "Sarıyar Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0347178,
+          36.6106249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886477809",
+      "properties": {
+        "@id": "node/4886477809",
+        "name": "Gökçe Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0298526,
+          36.6039097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886477810",
+      "properties": {
+        "@id": "node/4886477810",
+        "name": "Açıkdeniz Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0422738,
+          36.5597662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886498643",
+      "properties": {
+        "@id": "node/4886498643",
+        "name": "Belceğiz Körfezi",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0996377,
+          36.5271854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886526457",
+      "properties": {
+        "@id": "node/4886526457",
+        "name": "Güvercinlik Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1236685,
+          36.5198745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886557629",
+      "properties": {
+        "@id": "node/4886557629",
+        "name": "Sarıyar Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1153381,
+          36.3904453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886557630",
+      "properties": {
+        "@id": "node/4886557630",
+        "name": "Sancı Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1212698,
+          36.3809062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4886557632",
+      "properties": {
+        "@id": "node/4886557632",
+        "name": "Gemileğe Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1404095,
+          36.3737672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4955512152",
+      "properties": {
+        "@id": "node/4955512152",
+        "name": "Blauhimmel beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5697764,
+          36.5567835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5073734296",
+      "properties": {
+        "@id": "node/5073734296",
+        "name": "Günlüklük Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9269397,
+          36.7346838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5073734297",
+      "properties": {
+        "@id": "node/5073734297",
+        "name": "Osmanağa Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9205389,
+          36.7325036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5073734298",
+      "properties": {
+        "@id": "node/5073734298",
+        "name": "Poruklu Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9270872,
+          36.7432085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5357388194",
+      "properties": {
+        "@id": "node/5357388194",
+        "name": "Ακρωτήριο Περιστεριά",
+        "name:el": "Ακρωτήριο Περιστεριά",
+        "name:en": "Cape Peristeria",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9108715,
+          37.0407845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5363679157",
+      "properties": {
+        "@id": "node/5363679157",
+        "name": "Ακρ. Μέρμυγκας",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6841827,
+          36.2597187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5373638440",
+      "properties": {
+        "@id": "node/5373638440",
+        "name": "Kızıl Burun",
+        "natural": "cape",
+        "wikidata": "Q34963356"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9564695,
+          36.6008722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5373648498",
+      "properties": {
+        "@id": "node/5373648498",
+        "name": "Dişli Burnu",
+        "name:en": "Disli Cape",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.047953,
+          36.5710443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5373648499",
+      "properties": {
+        "@id": "node/5373648499",
+        "name": "Serçe",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.047295,
+          36.57905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5373648500",
+      "properties": {
+        "@id": "node/5373648500",
+        "name": "Atabol Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9642085,
+          36.6756166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5390586894",
+      "properties": {
+        "@id": "node/5390586894",
+        "name": "Ακρωτήριο Λιανή Πούντα",
+        "name:el": "Ακρωτήριο Λιανή Πούντα",
+        "name:en": "Cape Liani Pounda",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9879583,
+          36.9354849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5404616703",
+      "properties": {
+        "@id": "node/5404616703",
+        "name": "Cennet Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5163342,
+          36.4785728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5404616704",
+      "properties": {
+        "@id": "node/5404616704",
+        "name": "Kleopatra Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5176055,
+          36.4800955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5405027344",
+      "properties": {
+        "@id": "node/5405027344",
+        "name": "Όρμος Βρουλιδίων",
+        "name:el": "Όρμος Βρουλιδίων",
+        "name:en": "Vroulidia Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0368985,
+          36.9624555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5405027926",
+      "properties": {
+        "@id": "node/5405027926",
+        "name": "Όρμος Καμηλά",
+        "name:el": "Όρμος Καμηλά",
+        "name:en": "Kamila Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0416125,
+          36.9650301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5405030704",
+      "properties": {
+        "@id": "node/5405030704",
+        "name": "Ακροτήριο Κατσούνι",
+        "name:el": "Ακροτήριο Κατσούνι",
+        "name:en": "Cape Katsouni",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0464766,
+          36.9706875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5541855028",
+      "properties": {
+        "@id": "node/5541855028",
+        "name": "Hisarönü Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1270707,
+          36.7867179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5619968413",
+      "properties": {
+        "@id": "node/5619968413",
+        "lifeguard": "no",
+        "name": "Παραλία της Σάρα",
+        "name:el": "Παραλία της Σάρα",
+        "name:en": "Sara Beach",
+        "natural": "beach",
+        "supervised": "no",
+        "surface": "stone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8363332,
+          36.6226873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5756439129",
+      "properties": {
+        "@id": "node/5756439129",
+        "name": "Taşlık Plajı",
+        "natural": "beach",
+        "wikidata": "Q49324963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6872267,
+          36.7196611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6030417218",
+      "properties": {
+        "@id": "node/6030417218",
+        "description": "Παραλία χωριού",
+        "name": "παραλία",
+        "natural": "beach",
+        "surface": "paving_stones"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2535396,
+          37.5901539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6082975970",
+      "properties": {
+        "@id": "node/6082975970",
+        "name": "Aksu Belediyesi Halk Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8866393,
+          36.8533842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6120215283",
+      "properties": {
+        "@id": "node/6120215283",
+        "name": "Όρμος Ναύλακας",
+        "name:el": "Όρμος Ναύλακας",
+        "name:es": "Bahía de Naulakas",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5852375,
+          36.1339929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6120220841",
+      "properties": {
+        "@id": "node/6120220841",
+        "name": "Όρμος Λιμενάρι",
+        "name:el": "Όρμος Λιμενάρι",
+        "name:en": "Limenari bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5756674,
+          36.1529237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6120225817",
+      "properties": {
+        "@id": "node/6120225817",
+        "harbour": "yes",
+        "name": "Μανδράκι",
+        "name:el": "Μανδράκι",
+        "name:en": "Mandraki",
+        "name:es": "Bahía Mandraki",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.597801,
+          36.1484015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6148867502",
+      "properties": {
+        "@id": "node/6148867502",
+        "name": "Doğanbey Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8669771,
+          38.0316194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6344474247",
+      "properties": {
+        "@id": "node/6344474247",
+        "name": "Piyade Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3606855,
+          38.2290314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6444239585",
+      "properties": {
+        "@id": "node/6444239585",
+        "name": "Halk Plajı",
+        "name:en": "Public Beach",
+        "name:ru": "Общественные Пляж- бесплатно",
+        "name:tr": "Halk Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2644906,
+          36.8503179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7018238652",
+      "properties": {
+        "@id": "node/7018238652",
+        "name": "Narlıdere Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8466557,
+          38.931368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7131917808",
+      "properties": {
+        "@id": "node/7131917808",
+        "name": "ION CLUB Windsurf Beach",
+        "natural": "beach",
+        "seamark:seabed_area:surface": "sand",
+        "surface": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3851386,
+          38.24787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7131917809",
+      "properties": {
+        "@id": "node/7131917809",
+        "description": "Windsurfing School",
+        "name": "Myga Surf City",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3841945,
+          38.2494372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7132072402",
+      "properties": {
+        "@id": "node/7132072402",
+        "name": "Bubi Sörf Okulu",
+        "natural": "beach",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.384306,
+          38.2511834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7243273079",
+      "properties": {
+        "@id": "node/7243273079",
+        "name": "Okluk Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1649139,
+          36.9154186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7484980530",
+      "properties": {
+        "@id": "node/7484980530",
+        "alt_name:de": "Kap Ammoudia",
+        "name": "Ακρωτήριο Σκανδάρι",
+        "name:de": "Kap Skandari",
+        "name:en": "Cape Skandari",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2787305,
+          36.9159103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7653887989",
+      "properties": {
+        "@id": "node/7653887989",
+        "name": "Zeytin Plajı",
+        "natural": "beach",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2535472,
+          37.9758195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7737095007",
+      "properties": {
+        "@id": "node/7737095007",
+        "name": "Küçükbük Plajı",
+        "natural": "beach",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3572849,
+          37.1411471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7737367685",
+      "properties": {
+        "@id": "node/7737367685",
+        "name": "Molla İbrahim",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7762698,
+          36.9991924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7748215385",
+      "properties": {
+        "@id": "node/7748215385",
+        "name": "Merdimek",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9943555,
+          36.7986204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7839119541",
+      "properties": {
+        "@id": "node/7839119541",
+        "name": "Όρμος Ακτή",
+        "name:el": "Όρμος Ακτή",
+        "name:en": "Akti Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0429375,
+          36.9609998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7920704866",
+      "properties": {
+        "@id": "node/7920704866",
+        "name": "Çam",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2628115,
+          37.9117419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7952856571",
+      "properties": {
+        "@id": "node/7952856571",
+        "name": "Mavişehir Sahili",
+        "natural": "beach",
+        "start_date": "1970.01.01",
+        "surface": "paving_stones"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2292505,
+          37.4023294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8060699680",
+      "properties": {
+        "@id": "node/8060699680",
+        "name": "Άγιος Βασίλειος",
+        "natural": "beach",
+        "surface": "paved"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3402794,
+          36.5400333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8060735431",
+      "properties": {
+        "@id": "node/8060735431",
+        "name": "Μαμούνια",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3578835,
+          36.5663738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8060735451",
+      "properties": {
+        "@id": "node/8060735451",
+        "name": "Τζανάκι",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3432274,
+          36.5352023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8097724587",
+      "properties": {
+        "@id": "node/8097724587",
+        "name": "Böğürtlen Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4582646,
+          38.1917204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8155411480",
+      "properties": {
+        "@id": "node/8155411480",
+        "name": "Ακρωτήριο Πουνέντη",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5597743,
+          36.1215387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8190064757",
+      "properties": {
+        "@id": "node/8190064757",
+        "name": "Lagada Beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0154397,
+          36.7643482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8225342369",
+      "properties": {
+        "@id": "node/8225342369",
+        "name": "Διακούρι",
+        "name:el": "Διακούρι",
+        "name:en": "Diakouri",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5924473,
+          36.1558431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8375560764",
+      "properties": {
+        "@id": "node/8375560764",
+        "name": "Gümüşkoy",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6414186,
+          38.3492087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8388814172",
+      "properties": {
+        "@id": "node/8388814172",
+        "name": "Kargı",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3302654,
+          37.0043193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8464048327",
+      "properties": {
+        "@id": "node/8464048327",
+        "name": "Asar Burnu",
+        "name:en": "Asar Cape",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5263618,
+          37.4951159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8519030103",
+      "properties": {
+        "@id": "node/8519030103",
+        "name": "Selinti Burnu",
+        "natural": "cape",
+        "source:website": "https://www.geonames.org/10641628/selinti-burnu.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2959261,
+          36.2350954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8519030104",
+      "properties": {
+        "@id": "node/8519030104",
+        "name": "Kulaklımakam Burnu",
+        "natural": "cape",
+        "source:website": "https://www.geonames.org/10641629/kulaklimakam-burnu.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.3337479,
+          36.2164517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8519030105",
+      "properties": {
+        "@id": "node/8519030105",
+        "name": "Kömürlük Burnu",
+        "natural": "cape",
+        "source:website": "https://www.geonames.org/10641627/koemuerluek-burnu.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.234269,
+          36.3195366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8666879194",
+      "properties": {
+        "@id": "node/8666879194",
+        "name": "Actas Beach",
+        "natural": "beach",
+        "surface": "pebblestone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1078388,
+          36.480098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8669353879",
+      "properties": {
+        "@id": "node/8669353879",
+        "int_name": "Akrotiri Stifi",
+        "name": "Ακροτίρι Στιφί",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9604291,
+          37.4435124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8675837869",
+      "properties": {
+        "@id": "node/8675837869",
+        "int_name": "Ormos Ποροσ",
+        "name": "Όρμος Πόροσ",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9911337,
+          37.4606203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8675837870",
+      "properties": {
+        "@id": "node/8675837870",
+        "int_name": "Ormos Palos",
+        "name": "Όρμος Πάλοσ",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9874322,
+          37.4574096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8675882964",
+      "properties": {
+        "@id": "node/8675882964",
+        "int_name": "Ormos Tsagari",
+        "name": "Όρμος Τσαγκάρι",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9713068,
+          37.45132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8675882969",
+      "properties": {
+        "@id": "node/8675882969",
+        "int_name": "Ormos Spilia",
+        "name": "Όρμος Σπηλιά",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9632333,
+          37.4550632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8681263201",
+      "properties": {
+        "@id": "node/8681263201",
+        "int_name": "Ormos Chochlia",
+        "name": "Όρμος Χοχλιά",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9384551,
+          37.4666325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8801374781",
+      "properties": {
+        "@id": "node/8801374781",
+        "name": "Şat Burnu",
+        "natural": "cape"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7023801,
+          38.4750379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8866191561",
+      "properties": {
+        "@id": "node/8866191561",
+        "name": "Όρμος Σουμάνη",
+        "name:el": "Όρμος Σουμάνη",
+        "name:en": "Soumani Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0907146,
+          36.0824539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8866229885",
+      "properties": {
+        "@id": "node/8866229885",
+        "name": "Όρμος Αγίου Νικολάου",
+        "name:el": "Όρμος Αγίου Νικολάου",
+        "name:en": "Agios Nikolaos Bay",
+        "name:ru": "бухта Агиос-Николаос",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0890367,
+          36.0692979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8866334222",
+      "properties": {
+        "@id": "node/8866334222",
+        "name": "Όρμος Πευκών",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.049665,
+          36.0686165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8933257606",
+      "properties": {
+        "@id": "node/8933257606",
+        "name": "Zeytinlikuyu Halk Plajı",
+        "natural": "beach",
+        "surface": "sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5239785,
+          37.2562209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8945677591",
+      "properties": {
+        "@id": "node/8945677591",
+        "name": "Kadınlar Plajı",
+        "natural": "beach",
+        "wikidata": "Q49321358",
+        "wikimedia_commons": "Category:Ladies Beach (Kuşadası)",
+        "wikipedia": "en:Ladies Beach, Kuşadası"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2434542,
+          37.8461262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8945687447",
+      "properties": {
+        "@id": "node/8945687447",
+        "name": "Halk Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2635804,
+          37.8670038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8945692372",
+      "properties": {
+        "@id": "node/8945692372",
+        "name": "Kavaklı Burun Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.152498,
+          37.6937136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9008709217",
+      "properties": {
+        "@id": "node/9008709217",
+        "name": "Μονοδέντρι",
+        "natural": "cape",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7932258,
+          37.2996451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866572",
+      "properties": {
+        "@id": "node/9092866572",
+        "name": "Ormos Pigadi",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5437895,
+          37.5929476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866573",
+      "properties": {
+        "@id": "node/9092866573",
+        "name": "Ormos Mántra",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5612507,
+          37.5978271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866574",
+      "properties": {
+        "@id": "node/9092866574",
+        "name": "Ormos Gria",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.534037,
+          37.6014737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866575",
+      "properties": {
+        "@id": "node/9092866575",
+        "int_name": "Ormos Maneta",
+        "name": "Όρμος Μανέτα",
+        "name:el": "Όρμος Μανέτα",
+        "name:en": "Maneta Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4981222,
+          37.5754161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866576",
+      "properties": {
+        "@id": "node/9092866576",
+        "int_name": "Ormos Vitsiliá",
+        "name": "Όρμος Βιτσιλιά",
+        "name:el": "Όρμος Βιτσιλιά",
+        "name:en": "Vitsilia Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5083682,
+          37.5440074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866577",
+      "properties": {
+        "@id": "node/9092866577",
+        "int_name": "Ormos Vlichada",
+        "name": "Όρμος Βλυχάδα",
+        "name:el": "Όρμος Βλυχάδα",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5057075,
+          37.5307527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866578",
+      "properties": {
+        "@id": "node/9092866578",
+        "int_name": "Ormos Kasidi",
+        "name": "Όρμος Κασίδη",
+        "name:el": "Όρμος Κασίδη",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5001821,
+          37.5346579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866579",
+      "properties": {
+        "@id": "node/9092866579",
+        "int_name": "Ormos Agios Ioannis",
+        "name": "Όρμος Άγιος Ιωάννης",
+        "name:el": "Όρμος Άγιος Ιωάννης",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4961266,
+          37.5389117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866580",
+      "properties": {
+        "@id": "node/9092866580",
+        "int_name": "Ormos Petrokopió",
+        "name": "Όρμος Πετροκοπιό",
+        "name:el": "Όρμος Πετροκοπιό",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4859557,
+          37.558646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866581",
+      "properties": {
+        "@id": "node/9092866581",
+        "int_name": "Ormos Elidáki",
+        "name": "Όρμος Ελιδάκι",
+        "name:el": "Όρμος Ελιδάκι",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4812779,
+          37.5623201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866582",
+      "properties": {
+        "@id": "node/9092866582",
+        "int_name": "Ormos Pelekaniá",
+        "name": "Όρμος Πελεκανιά",
+        "name:el": "Όρμος Πελεκανιά",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.479969,
+          37.5652287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866594",
+      "properties": {
+        "@id": "node/9092866594",
+        "int_name": "Ormos Aspa",
+        "name": "Όρμος Άσπα",
+        "name:el": "Όρμος Άσπα",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4781666,
+          37.5632386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866598",
+      "properties": {
+        "@id": "node/9092866598",
+        "int_name": "Ormos Kambi",
+        "name": "Όρμος Καμπί",
+        "name:el": "Όρμος Καμπί",
+        "name:en": "Kampi Bay",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4748354,
+          37.568479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9092866599",
+      "properties": {
+        "@id": "node/9092866599",
+        "name": "Ormos Korseon",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4723244,
+          37.5778641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9093661409",
+      "properties": {
+        "@id": "node/9093661409",
+        "name": "Ormos Michanikos",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5437197,
+          37.5155639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9154898793",
+      "properties": {
+        "@id": "node/9154898793",
+        "description": "Small beach, no sand, just stones. Beautiful sea for swimming.",
+        "name": "Beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2762308,
+          37.0494804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9685243178",
+      "properties": {
+        "@id": "node/9685243178",
+        "name": "Free public beach",
+        "name:ru": "Бесплатный общественный пляж",
+        "natural": "beach",
+        "surface": "fine_sand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2437829,
+          36.8308001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9933516938",
+      "properties": {
+        "@id": "node/9933516938",
+        "name": "Κόλπος Μαλτεζάνα",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3869966,
+          36.574173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9976154060",
+      "properties": {
+        "@id": "node/9976154060",
+        "name": "Akvaryum koyu",
+        "name:en": "Akvaryum bay",
+        "name:ru": "Аквариум",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2830005,
+          36.7939281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10027072860",
+      "properties": {
+        "@id": "node/10027072860",
+        "name": "Dyo Liskaria",
+        "natural": "beach",
+        "surface": "gravel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8484731,
+          37.1699153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10135155715",
+      "properties": {
+        "@id": "node/10135155715",
+        "name": "Pamucak Plajıı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2407941,
+          36.8123379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10135155720",
+      "properties": {
+        "@id": "node/10135155720",
+        "name": "Grand Yazıcı Club Turban Otel Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2429967,
+          36.826702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10140210650",
+      "properties": {
+        "@id": "node/10140210650",
+        "name": "Kadırga Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.296103,
+          36.7394874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10301163512",
+      "properties": {
+        "@id": "node/10301163512",
+        "name": "TAYU Beach of Palms",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3850361,
+          38.2520133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10637162131",
+      "properties": {
+        "@id": "node/10637162131",
+        "lifeguard": "no",
+        "name": "Kayalık Plajı",
+        "name:en": "Kayalık Beach",
+        "natural": "beach",
+        "supervised": "no",
+        "surface": "stone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6315309,
+          38.5086974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10699686697",
+      "properties": {
+        "@id": "node/10699686697",
+        "name": "Bostanlık Koyu",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5409415,
+          36.5215905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10973313178",
+      "properties": {
+        "@id": "node/10973313178",
+        "name": "Ορμ. Τηγάνι",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7023369,
+          36.2562657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10973319132",
+      "properties": {
+        "@id": "node/10973319132",
+        "name": "Ορμ. Εμπορειός",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7167197,
+          36.2657521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10973333420",
+      "properties": {
+        "@id": "node/10973333420",
+        "name": "Ορμ. Αλιμιάς",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7084297,
+          36.2683983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10973333817",
+      "properties": {
+        "@id": "node/10973333817",
+        "name": "Ορμ. Τοίχος",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.708629,
+          36.256656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11046774891",
+      "properties": {
+        "@id": "node/11046774891",
+        "name": "Gerence",
+        "natural": "bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5130928,
+          38.4297379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11063273510",
+      "properties": {
+        "@id": "node/11063273510",
+        "name": "Urla Kum Denizi Plajı",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7830174,
+          38.3611767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11068522253",
+      "properties": {
+        "@id": "node/11068522253",
+        "description": "Large (20 cm in diameter) to small stones on the shore. In the sea - slippery stones ~12 cm. Slippers are highly recommended.",
+        "name": "Wild stone beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8182436,
+          36.7625366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11187612822",
+      "properties": {
+        "@id": "node/11187612822",
+        "lifeguard": "no",
+        "name": "Beach 68",
+        "natural": "beach",
+        "supervised": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0949736,
+          36.4859041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11187635181",
+      "properties": {
+        "@id": "node/11187635181",
+        "lifeguard": "yes",
+        "name": "Beach 69",
+        "natural": "beach",
+        "supervised": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0961561,
+          36.4847646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11195602289",
+      "properties": {
+        "@id": "node/11195602289",
+        "name": "Sapsila",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.560898,
+          37.3115574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11199343358",
+      "properties": {
+        "@id": "node/11199343358",
+        "name": "Aspri",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.555874,
+          37.3268323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11228671984",
+      "properties": {
+        "@id": "node/11228671984",
+        "access": "private",
+        "name": "Green Pine Beach",
+        "natural": "beach",
+        "supervised": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1165483,
+          36.5521245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11228671989",
+      "properties": {
+        "@id": "node/11228671989",
+        "name": "Paid Istanbul Hotel's Beach",
+        "natural": "beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5701418,
+          36.5572427
+        ]
+      }
+    }
+  ]
+}

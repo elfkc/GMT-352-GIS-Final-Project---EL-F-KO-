@@ -1,0 +1,2244 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-21T17:56:39Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/1197579",
+      "properties": {
+        "@id": "relation/1197579",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Dilek Yarımadası Millî Parkı",
+        "name:de": "Nationalpark Dilek-Halbinsel",
+        "name:en": "Dilek Peninsula National Park",
+        "name:it": "Parco nazionale della Troade",
+        "name:tr": "Dilek Yarımadası Millî Parkı",
+        "type": "multipolygon",
+        "wikidata": "Q20650897",
+        "wikimedia_commons": "Category:Dilek Peninsula-Büyük Menderes Delta National Park",
+        "wikipedia": "tr:Dilek Yarımadası-Büyük Menderes Deltası Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1251099,
+          37.5825856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1714988",
+      "properties": {
+        "@id": "relation/1714988",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Burdur Gölü Tabiat Parkı",
+        "name:en": "Lake Burdur Nature Reserve",
+        "network": "Ramsar site",
+        "ramsar": "yes",
+        "ramsar_no": "658",
+        "type": "boundary",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2332318,
+          37.7436867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1715004",
+      "properties": {
+        "@id": "relation/1715004",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Gediz Deltası",
+        "name:en": "Gediz Delta",
+        "network": "Ramsar site",
+        "ramsar": "yes",
+        "ramsar_no": "945",
+        "type": "boundary",
+        "wikidata": "Q6053312",
+        "wikimedia_commons": "Category:Gediz Delta",
+        "wikipedia": "tr:Gediz Deltası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.903925,
+          38.5226105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1715703",
+      "properties": {
+        "@id": "relation/1715703",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Olimpos Beydağları Millî Parkı",
+        "name:el": "Εθνικός Δρυμός Ολύμπου",
+        "name:en": "Olimpos Beydağları National Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4981304,
+          36.5167438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1715902",
+      "properties": {
+        "@id": "relation/1715902",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Honaz Dağı Millî Parkı",
+        "name:en": "Honaz Mountain National Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "type": "multipolygon",
+        "wikidata": "Q611484",
+        "wikimedia_commons": "Category:Mount Honaz",
+        "wikipedia": "tr:Honaz Dağı Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2747634,
+          37.7145527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1715973",
+      "properties": {
+        "@id": "relation/1715973",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Kızıldağ Millî Parkı",
+        "name:en": "Kızıldağ National Park",
+        "name:tr": "Kızıldağ Millî Parkı",
+        "source": "gis2.cevreorman.gov.tr",
+        "type": "multipolygon",
+        "wikidata": "Q6037673",
+        "wikimedia_commons": "Category:Kızıldağ National Park",
+        "wikipedia": "tr:Kızıldağ Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.259285,
+          37.764985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1715974",
+      "properties": {
+        "@id": "relation/1715974",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Beyşehir Gölü Millî Parkı",
+        "name:en": "Lake Beyşehir National Park",
+        "name:tr": "Beyşehir Gölü Millî Parkı",
+        "name:zh": "贝伊谢希尔湖国家公园",
+        "source": "gis2.cevreorman.gov.tr",
+        "type": "boundary",
+        "wikidata": "Q12808845",
+        "wikimedia_commons": "Category:Lake Beyşehir National Park",
+        "wikipedia": "tr:Beyşehir Gölü Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.496295,
+          37.71068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1717306",
+      "properties": {
+        "@id": "relation/1717306",
+        "boundary": "protected_area",
+        "layer": "-1",
+        "leisure": "nature_reserve",
+        "name": "Kartal Gölü Doğa Koruma Alanı",
+        "name:en": "Lake Kartal Nature Reserve",
+        "type": "boundary",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8492919,
+          37.1049002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/1717328",
+      "properties": {
+        "@id": "relation/1717328",
+        "boundary": "protected_area",
+        "layer": "-1",
+        "leisure": "nature_reserve",
+        "name": "Sırtlan Dağı Doğa Koruma Alanı",
+        "name:en": "Mount Sırtlan Nature Reserve",
+        "source": "gis2.cevreorman.gov.tr/mp",
+        "type": "boundary",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5634428,
+          37.1613439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/2124874",
+      "properties": {
+        "@id": "relation/2124874",
+        "boundary": "protected_area",
+        "name": "Bafa Gölü Tabiat Parkı",
+        "name:el": "Lake Bafa Nature Park",
+        "name:tr": "Bafa Gölü Tabiat Parkı",
+        "type": "multipolygon",
+        "wikidata": "Q108227125",
+        "wikimedia_commons": "Category:Lake Bafa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4525786,
+          37.5118358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/3589462",
+      "properties": {
+        "@id": "relation/3589462",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Αγ. Φωκάς - Ψαλίδι - Καστέλο - Ηρακλής Νήσου Κω",
+        "name:en": "Agios Fokas - Psalidi - Kastelo - Iraklis Nisou Ko",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2894673,
+          36.8724391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/4200393",
+      "properties": {
+        "@id": "relation/4200393",
+        "boundary": "protected_area",
+        "heritage": "1",
+        "heritage:operator": "whc",
+        "name": "Hierapolis-Pamukkale",
+        "natural": "bare_rock",
+        "ref:whc": "485",
+        "type": "multipolygon",
+        "whc:inscription_date": "1988",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1238424,
+          37.9296326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/4200395",
+      "properties": {
+        "@id": "relation/4200395",
+        "boundary": "protected_area",
+        "heritage": "1",
+        "heritage:operator": "whc",
+        "heritage:website": "https://whc.unesco.org/en/list/484",
+        "name": "Xanthos-Letoon",
+        "ref:whc": "484",
+        "type": "multipolygon",
+        "whc:criteria": "(ii)(iii)",
+        "whc:inscription_date": "1988",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3054823,
+          36.3451604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/6163690",
+      "properties": {
+        "@id": "relation/6163690",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Νήσος Τήλος",
+        "name:en": "Nisos Tilos",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3396302,
+          36.446491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/11202937",
+      "properties": {
+        "@id": "relation/11202937",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Marmaris Millî Parkı",
+        "name:de": "Nationalpark Marmaris",
+        "name:en": "Marmaris National Park",
+        "name:ru": "Национальный парк Мармарис",
+        "name:tr": "Marmaris Millî Parkı",
+        "source": "gis2.cevreorman.gov.tr",
+        "type": "boundary",
+        "wikidata": "Q24915245",
+        "wikimedia_commons": "Category:Marmaris National Park",
+        "wikipedia": "tr:Marmaris Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3786519,
+          36.8368169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/16778756",
+      "properties": {
+        "@id": "relation/16778756",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Τέλενδος (Καλυμνίων)",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9043564,
+          37.0038972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/16826243",
+      "properties": {
+        "@id": "relation/16826243",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Αγ. Θεολόγος - Χαλί Νήσου Καλύμνου",
+        "tourism": "information",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0412363,
+          36.9593248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/19828990",
+      "properties": {
+        "@id": "relation/19828990",
+        "boundary": "protected_area",
+        "fixme": "approximate",
+        "leisure": "nature_reserve",
+        "name": "Antalya Düzlerçamı Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "type": "multipolygon",
+        "wikipedia": "tr:Antalya Düzlerçamı YHGS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5008459,
+          37.0380361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/117631431",
+      "properties": {
+        "@id": "way/117631431",
+        "boundary": "national_park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2435323,
+          36.8545738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/119565751",
+      "properties": {
+        "@id": "way/119565751",
+        "boundary": "national_park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2679505,
+          36.8699044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126607125",
+      "properties": {
+        "@id": "way/126607125",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Başkomutan Tarihî Millî Parkı",
+        "name:en": "Commander-in-Chief National Historic Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "wikidata": "Q20471962",
+        "wikimedia_commons": "Category:Commander-in-Chief National Historic Park",
+        "wikipedia": "tr:Başkomutan Tarihî Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.391205,
+          38.7010582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126608854",
+      "properties": {
+        "@id": "way/126608854",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Köprülü Kanyon Millî Parkı",
+        "name:en": "Köprülü Canyon National Park",
+        "name:fr": "Canyon Köprülü",
+        "source": "gis2.cevreorman.gov.tr",
+        "wikidata": "Q6034089",
+        "wikimedia_commons": "Category:Köprülü Canyon National Park",
+        "wikipedia": "tr:Köprülü Kanyon Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1439632,
+          37.271611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126611021",
+      "properties": {
+        "@id": "way/126611021",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Saklıkent Millî Parkı",
+        "name:en": "Saklıkent National Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "wikidata": "Q79753",
+        "wikimedia_commons": "Category:Saklıkent Canyon",
+        "wikipedia": "tr:Saklıkent Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.4470646,
+          36.4497411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126616427",
+      "properties": {
+        "@id": "way/126616427",
+        "alt_name": "Termessos Güllük Dağı Millî Parkı",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Güllük Dağı Millî Parkı",
+        "name:en": "Gulluk Mountain National Park",
+        "name:it": "Parco nazionale di Güllük Dağı-Termessos",
+        "source": "gis2.cevreorman.gov.tr",
+        "wikidata": "Q18844210",
+        "wikimedia_commons": "Category:Güllük Mountain National Park",
+        "wikipedia": "tr:Güllük Dağı Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4842695,
+          36.9856542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126621034",
+      "properties": {
+        "@id": "way/126621034",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Altınbeşik Mağarası Millî Parkı",
+        "name:en": "Altınbeşik Cave National Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "wikidata": "Q6014498",
+        "wikimedia_commons": "Category:Altınbeşik Cave National Park",
+        "wikipedia": "tr:Altınbeşik Mağarası Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6227302,
+          37.0492299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126623874",
+      "properties": {
+        "@id": "way/126623874",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Spil Dağı Millî Parkı",
+        "name:en": "Spil Mountain National Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "website": "http://spildagi.tabiat.gov.tr/",
+        "wikidata": "Q6011467",
+        "wikimedia_commons": "Category:Mount Spil National Park",
+        "wikipedia": "tr:Spil Dağı Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4640705,
+          38.5626335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126639093",
+      "properties": {
+        "@id": "way/126639093",
+        "boundary": "national_park",
+        "leisure": "nature_reserve",
+        "name": "Kovada Gölü Millî Parkı",
+        "name:en": "Lake Kovada National Park",
+        "source": "gis2.cevreorman.gov.tr",
+        "wikipedia": "tr:Kovada Gölü Millî Parkı",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8906205,
+          37.6383397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126776294",
+      "properties": {
+        "@id": "way/126776294",
+        "boundary": "protected_area",
+        "landuse": "forest",
+        "leaf_cycle": "deciduous",
+        "leaf_type": "broadleaved",
+        "leisure": "nature_reserve",
+        "name": "Kasnak Meşesi Ormanı Doğa Koruma Alanı",
+        "name:en": "Kasnak Oak Forest Nature Reserve",
+        "source": "gis2.cevreorman.gov.tr/mp",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8273466,
+          37.750656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126776300",
+      "properties": {
+        "@id": "way/126776300",
+        "alt_name": "Çığlıkkara;Çığlıkkara Ormanları",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Çığlıkara Doğa Koruma Alanı",
+        "name:de": "Çığlıkara Naturschutzgebiet",
+        "name:en": "Çığlıkara Nature Reserve",
+        "source": "gis2.cevreorman.gov.tr/mp",
+        "wikidata": "Q28220197",
+        "wikipedia": "tr:Çığlıkara Ormanları",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8474294,
+          36.5266736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126777106",
+      "properties": {
+        "@id": "way/126777106",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Alacadağ Doğa Koruma Alanı",
+        "name:en": "Alacadağ Nature Reserve",
+        "source": "http://gis2.cevreorman.gov.tr/mp/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0506321,
+          36.3766569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126778131",
+      "properties": {
+        "@id": "way/126778131",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Dibek Doğa Koruma Alanı",
+        "name:en": "Dibek Nature Reserve",
+        "source": "http://gis2.cevreorman.gov.tr/mp/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2538771,
+          36.6379031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126800845",
+      "properties": {
+        "@id": "way/126800845",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Dandindere Doğa Koruma Alanı",
+        "name:en": "Dandindere Nature Reserve",
+        "source": "gis2.cevreorman.gov.tr/mp/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2825542,
+          38.8493984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/126805881",
+      "properties": {
+        "@id": "way/126805881",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Sütçüler Sığla Ormanı Doğa Koruma Alanı",
+        "name:en": "Sütçüler Sığla Forest Nature Reserve",
+        "source": "gis2.cevreorman.gov.tr/mp/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8393358,
+          37.3608381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/131469283",
+      "properties": {
+        "@id": "way/131469283",
+        "access": "customers",
+        "alt_name": "Perge",
+        "archaeological_site": "city",
+        "boundary": "protected_area",
+        "historic": "archaeological_site",
+        "historic:civilization": "ancient_greek",
+        "historic:period": "archaic_greece",
+        "leisure": "nature_reserve",
+        "museum": "yes",
+        "name": "Perga",
+        "name:el": "Πέργη",
+        "name:pl": "Perge",
+        "name:ru": "Перге",
+        "name:uk": "Перге",
+        "opening_hours": "08:00-17:00",
+        "protect_class": "22",
+        "tourism": "attraction",
+        "website": "https://muze.gov.tr/muze-detay?SectionId=PRG01&DistId=PRG",
+        "wikidata": "Q719815",
+        "wikimedia_commons": "Category:Perge",
+        "wikipedia": "en:Perga",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8542057,
+          36.9643869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137723136",
+      "properties": {
+        "@id": "way/137723136",
+        "alt_name": "Sardes",
+        "alt_name:he": "סְפָרַד",
+        "archaeological_site": "city",
+        "boundary": "protected_area",
+        "historic": "archaeological_site",
+        "historic:civilization": "lydian",
+        "name": "Sardis",
+        "name:akk": "𒊓𒌓𒁺",
+        "name:egy": "𓐠𓊪𓃭𓍿𓄿𓈉",
+        "name:el": "Σάρδεις",
+        "name:elx": "𒅖𒌓𒁕",
+        "name:grc": "Σάρδεις",
+        "name:he": "סרדיס",
+        "name:peo": "𐎿𐎱𐎼𐎭",
+        "name:ru": "Сарды",
+        "name:tr": "Sardes Artemis Tapınağı",
+        "name:uk": "Сарди",
+        "name:xld": "𐤳𐤱𐤠𐤭𐤣",
+        "protect_class": "22",
+        "source": "bing",
+        "tourism": "attraction",
+        "wikipedia": "tr:Sardis",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0404099,
+          38.4883209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138261466",
+      "properties": {
+        "@id": "way/138261466",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Άγ. Πάντες (Καλύμνου)",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.966533,
+          36.9503844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138261614",
+      "properties": {
+        "@id": "way/138261614",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Αγ. Ιωάννης Θεολόγου, Λακκί, Τραπεζίνα, Προφ. Ηλίας Νήσου Νισύρου",
+        "name:el": "Αγ. Ιωάννης Θεολόγου, Λακκί, Τραπεζίνα, Προφ. Ηλίας Νήσου Νισύρου",
+        "name:en": "Agios Ioannis Theologou - Lakki - Trapezina - Profitis Ilias",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.160862,
+          36.5945693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138261874",
+      "properties": {
+        "@id": "way/138261874",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Βίγλες-Αγριελιά-Θυμιανός-Ρίχτης-Παναγιά Στυλώτη (Κέφαλου Κω)",
+        "name:en": "Vigles - Agrielia - Thymianos - Richtis - Panagia Styloti (Kefalou Ko)",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9427824,
+          36.709603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138261902",
+      "properties": {
+        "@id": "way/138261902",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Βαγιές Δημοτικού Διαμερίσματος Μασσάρων Δήμου Αρχαγγέλου Νήσου Ρόδου",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0721492,
+          36.1498359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138261988",
+      "properties": {
+        "@id": "way/138261988",
+        "boundary": "protected_area",
+        "information": "wild_life",
+        "int_name": "Vounokalathos",
+        "leisure": "nature_reserve",
+        "name": "Βουνοκάλαθος",
+        "name:de": "Vounokalathos",
+        "name:el": "Βουνοκάλαθος",
+        "name:en": "Vounokalathos",
+        "source": "http://geodata.gov.gr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9889875,
+          36.1471579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138264280",
+      "properties": {
+        "@id": "way/138264280",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Κάστρο, Τσαγκάρη, Τσαμπί, Σαμπέη, Αέρας Δήμου Ηρακλειδών Νήσου Κω",
+        "name:en": "Kastro, Tsagari, Tsambi, Sambei, Aeras Dimou Heraklidon",
+        "source": "http://geodata.gov.gr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1116497,
+          36.8148824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138270672",
+      "properties": {
+        "@id": "way/138270672",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Αργυρού, Ψιλή Άμμος Δήμου Βαθέος",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0120943,
+          37.7135659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138270700",
+      "properties": {
+        "@id": "way/138270700",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Ασφενδιού - Πυλίου Δήμου Δικαίου Νήσου Κω",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1745556,
+          36.8584306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138271566",
+      "properties": {
+        "@id": "way/138271566",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Διαπόρι Δήμου Λέρου Νήσου Λέρου",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8831095,
+          37.1188001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138272685",
+      "properties": {
+        "@id": "way/138272685",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "int_name": "Katarti",
+        "leisure": "nature_reserve",
+        "name": "Κατάρτι",
+        "name:el": "Κατάρτι",
+        "name:en": "Katarti",
+        "source": "http://geodata.gov.gr",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8401428,
+          36.215243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138558591",
+      "properties": {
+        "@id": "way/138558591",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Λιβάδι-Κουτέλα-Αθυμαδάρι-Εχειλή νήσου Αστυπάλαιας",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3352285,
+          36.5345988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138566404",
+      "properties": {
+        "@id": "way/138566404",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Άσπρος Βράχος Δενδριάς (Αμπέλου-Μανολάτων)",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8050195,
+          37.7589121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138566408",
+      "properties": {
+        "@id": "way/138566408",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Χαμούλι-Γιαξί (Πλατάνου-Νεοχωρίου-Κουμαίικων)",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7609152,
+          37.7252419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514804",
+      "properties": {
+        "@id": "way/140514804",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "int_name": "Protected Area Kolymbia",
+        "leisure": "nature_reserve",
+        "name": "Προστατευόμενη περιοχή Κολύμπια",
+        "name:el": "Προστατευόμενη περιοχή Κολύμπια",
+        "name:en": "Protected Area Kolymbia",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1600255,
+          36.2543621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514805",
+      "properties": {
+        "@id": "way/140514805",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Κουλούκι - Μερικιά - Φυτώριο Δήμου Λέρου Νήσου Λέρου",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8368701,
+          37.1296379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514808",
+      "properties": {
+        "@id": "way/140514808",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0873237,
+          36.4057702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514824",
+      "properties": {
+        "@id": "way/140514824",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "int_name": "Ano Kalamonas",
+        "leisure": "nature_reserve",
+        "name": "Μέγα Δάσος, Άνω Καλαμώνας",
+        "name:de": "Mega Dasos, Ano Kalamonas",
+        "name:el": "Μέγα Δάσος, Άνω Καλαμώνας",
+        "name:en": "Ano Kalamonas",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0499811,
+          36.3201642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514941",
+      "properties": {
+        "@id": "way/140514941",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "int_name": "Protected area Panagia Tsambika Psili",
+        "leisure": "nature_reserve",
+        "name": "Προστατευόμενη περιοχή Παναγιά Τσαμπίκα Ψηλή",
+        "name:de": "Schutzgebiet Panagia Tsambika Psili",
+        "name:el": "Προστατευόμενη περιοχή Παναγιά Τσαμπίκα Ψηλή",
+        "name:en": "Protected area Panagia Tsambika Psili",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1502358,
+          36.2415554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514943",
+      "properties": {
+        "@id": "way/140514943",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Περιοχή Θεολόγου Δήμου Πεταλούδων Νήσου Ρόδου",
+        "name:de": "Perioche Theologou Dimou Petaloudon Nisou Rhodou",
+        "name:el": "Περιοχή Θεολόγου Δήμου Πεταλούδων Νήσου Ρόδου",
+        "name:en": "Periochi Theologou Dimou Petaloudon",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0220219,
+          36.3795523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514957",
+      "properties": {
+        "@id": "way/140514957",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Προφ. Ηλίας-Κατσουνδριά-Μεσόβουνο-Άμπελλα (Κω)",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0607706,
+          36.7951034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140514996",
+      "properties": {
+        "@id": "way/140514996",
+        "boundary": "protected_area",
+        "information": "wild_life",
+        "leisure": "nature_reserve",
+        "name": "Σκουμπάρδος περιοχή Ξηροκάμπου Δήμου Λέρου",
+        "source": "http://geodata.gov.gr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8635775,
+          37.1023809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140515024",
+      "properties": {
+        "@id": "way/140515024",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Σκουρνού - Παρθένη Δήμου Λέρου Νήσου Λέρου",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8088557,
+          37.1780749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140515182",
+      "properties": {
+        "@id": "way/140515182",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Τσίγκουνα περιοχής Ξηροκάμπου Δήμου Λέρου",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8701337,
+          37.1217755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140515230",
+      "properties": {
+        "@id": "way/140515230",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "leisure": "nature_reserve",
+        "name": "Υγροβιότοπος Αλυκής περιοχής Βάι Αλυκής Δήμου Δικαίου Νήσου Κω - Από Κοινοτήτων Πυλίου και Ασφενδίου Νήσου Κω",
+        "name:en": "Igroviotopos Alikis",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1701581,
+          36.8827497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140515233",
+      "properties": {
+        "@id": "way/140515233",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "int_name": "Filerimos",
+        "leisure": "nature_reserve",
+        "name": "Φιλέρημος",
+        "name:de": "Filerimos",
+        "name:el": "Φιλέρημος",
+        "name:en": "Filerimos",
+        "name:ru": "Голгофа",
+        "source": "http://geodata.gov.gr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1466096,
+          36.4005374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140515267",
+      "properties": {
+        "@id": "way/140515267",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "int_name": "Chortis of Lardos",
+        "leisure": "nature_reserve",
+        "name": "Χορτής Λάρδου",
+        "name:de": "Naturschutzgebiet Lardos",
+        "name:el": "Χορτής Λάρδου",
+        "name:en": "Chortis of Lardos",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9976804,
+          36.0837098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140515279",
+      "properties": {
+        "@id": "way/140515279",
+        "board_type": "wildlife",
+        "boundary": "protected_area",
+        "information": "board",
+        "int_name": "Psalidi",
+        "leisure": "nature_reserve",
+        "name": "Ψαλίδι",
+        "name:de": "Psalidi",
+        "name:el": "Ψαλίδι",
+        "name:en": "Psalidi",
+        "source": "http://geodata.gov.gr/",
+        "tourism": "information",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1634136,
+          36.3129232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/140517000",
+      "properties": {
+        "@id": "way/140517000",
+        "boundary": "protected_area",
+        "information": "wild_life",
+        "leisure": "nature_reserve",
+        "name": "Μοναστήρι Οινουσών",
+        "source": "http://geodata.gov.gr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1986744,
+          38.5361933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172796805",
+      "properties": {
+        "@id": "way/172796805",
+        "archaeological_site": "city",
+        "boundary": "protected_area",
+        "fee": "yes",
+        "historic": "archaeological_site",
+        "leisure": "nature_reserve",
+        "name": "Sagalassos Örenyeri",
+        "name:el": "Σαγαλασσός",
+        "name:ru": "Сагалассос",
+        "protect_class": "22",
+        "tourism": "attraction",
+        "wikidata": "Q279191",
+        "wikimedia_commons": "Category:Sagalassos",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5184735,
+          37.6752935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/178535456",
+      "properties": {
+        "@id": "way/178535456",
+        "boundary": "protected_area",
+        "name": "Karalar Höyüğü ve Roma Dönemi Arkeolojik Yerleşimi ve Nekropol anı",
+        "url": "http://www.civril.gov.tr/ortak_icerik/civril/KARALAR%20HÖYÜĞÜ%20TESCİL.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6470371,
+          38.3993433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/183387880",
+      "properties": {
+        "@id": "way/183387880",
+        "boundary": "protected_area",
+        "historic": "archaeological_site",
+        "source": "bing",
+        "tourism": "attraction",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0395263,
+          38.486993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195576829",
+      "properties": {
+        "@id": "way/195576829",
+        "boundary": "national_park",
+        "designation": "Yazılıkanyon Tabiat Parkı",
+        "leisure": "nature_reserve",
+        "name": "Yazılıkanyon Tabiat Parkı",
+        "wikidata": "Q49583509",
+        "wikimedia_commons": "Category:Yazılı Canyon Nature Park",
+        "wikipedia": "en:Yazılı Canyon Nature Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9392942,
+          37.4747873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/240570198",
+      "properties": {
+        "@id": "way/240570198",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Ενοποίηση Κέφαλος-Καμήλα & Λιμνιώνα-Σφακιά (Κέφαλου Κω)",
+        "source": "http://geodata.gov.gr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9687712,
+          36.7627364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/321309463",
+      "properties": {
+        "@id": "way/321309463",
+        "archaeological_site": "necropolis",
+        "boundary": "protected_area",
+        "historic": "archaeological_site",
+        "leisure": "nature_reserve",
+        "name": "Western necropolis",
+        "name:pl": "Zachodnia nekropolia",
+        "name:ru": "Западный некрополь",
+        "name:tr": "Batı Nekropolis",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8507242,
+          36.9668631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/926823948",
+      "properties": {
+        "@id": "way/926823948",
+        "boundary": "protected_area",
+        "int_name": "Paralia Alyki",
+        "leisure": "nature_reserve",
+        "name": "Παραλία Αλυκή",
+        "source": "https://natura2000.eea.europa.eu/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0189636,
+          37.706173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1112484228",
+      "properties": {
+        "@id": "way/1112484228",
+        "boundary": "protected_area",
+        "protect_class": "4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2892803,
+          36.2494618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138486",
+      "properties": {
+        "@id": "way/1353138486",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Muğla Bördübet Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1476023,
+          36.8516176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138489",
+      "properties": {
+        "@id": "way/1353138489",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Denizli Çivril Akdağ Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9832409,
+          38.3283499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138495",
+      "properties": {
+        "@id": "way/1353138495",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Gündoğmuş Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1165716,
+          36.8353027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138499",
+      "properties": {
+        "@id": "way/1353138499",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Muğla Köyceğiz Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.527406,
+          36.8962451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138512",
+      "properties": {
+        "@id": "way/1353138512",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Sivridağ Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4370084,
+          36.8107968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138514",
+      "properties": {
+        "@id": "way/1353138514",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Alanya Dimçayı Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2460241,
+          36.5795748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138515",
+      "properties": {
+        "@id": "way/1353138515",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Akseki-İbradı Üzümdere Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6991332,
+          37.0821953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138516",
+      "properties": {
+        "@id": "way/1353138516",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Afyon Sandıklı Akdağ Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0475531,
+          38.2992818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138684",
+      "properties": {
+        "@id": "way/1353138684",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Denizli Çardak Beylerli Gölü Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6845503,
+          37.7255014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138686",
+      "properties": {
+        "@id": "way/1353138686",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Afyon Dinar Karakuyu Gölü Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2462139,
+          38.0582785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138687",
+      "properties": {
+        "@id": "way/1353138687",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Muğla Yılanlı Çakmak Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6152542,
+          37.2247862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138688",
+      "properties": {
+        "@id": "way/1353138688",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "İzmir Bayındır Ovacık Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6959827,
+          38.3281544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138689",
+      "properties": {
+        "@id": "way/1353138689",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "İzmir Selçuk Gebekirse Gölü Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2847177,
+          37.9753244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138695",
+      "properties": {
+        "@id": "way/1353138695",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Burdur Karakaş Gölü Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9846797,
+          37.3836223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138696",
+      "properties": {
+        "@id": "way/1353138696",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Burdur-Burdur Gölü Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2272581,
+          37.7497549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138697",
+      "properties": {
+        "@id": "way/1353138697",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Sarıkaya Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1301292,
+          36.5415347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138698",
+      "properties": {
+        "@id": "way/1353138698",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Kaş Kıbrıs Çayı Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.670824,
+          36.4242655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353138699",
+      "properties": {
+        "@id": "way/1353138699",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Antalya Cevizli Gidengelmez Dağı Yaban Hayatı Geliştirme Sahası",
+        "protect_class": "6",
+        "protection_title": "Yaban Hayatı Geliştirme Sahası",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.8495455,
+          37.2542874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414437300",
+      "properties": {
+        "@id": "way/1414437300",
+        "boundary": "protected_area",
+        "leisure": "nature_reserve",
+        "name": "Belek Özel Çevre Koruma Bölgesi",
+        "name:en": "Belek Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "operator:wikidata": "Q4294547",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2019/12/20191225-34.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2165813,
+          36.8442322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414438722",
+      "properties": {
+        "@id": "way/1414438722",
+        "boundary": "protected_area",
+        "name": "Foça Özel Çevre Koruma Bölgesi",
+        "name:en": "Foça Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2007/06/20070613-7-1.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7205556,
+          38.6993056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414442630",
+      "properties": {
+        "@id": "way/1414442630",
+        "boundary": "protected_area",
+        "name": "Datça-Bozburun Özel Çevre Koruma Bölgesi",
+        "name:en": "Datça-Bozburun Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/arsiv/20702.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8288889,
+          36.6818055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414444020",
+      "properties": {
+        "@id": "way/1414444020",
+        "boundary": "protected_area",
+        "name": "Fethiye-Göcek Özel Çevre Koruma Bölgesi",
+        "name:en": "Fethiye-Göcek Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "operator:wikidata": "Q4294547",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/arsiv/24055.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9855556,
+          36.6716667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414445359",
+      "properties": {
+        "@id": "way/1414445359",
+        "boundary": "protected_area",
+        "name": "Gökova Özel Çevre Koruma Bölgesi",
+        "name:en": "Gökova Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2010/12/20101222-2-2.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9051389,
+          36.9306944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414449765",
+      "properties": {
+        "@id": "way/1414449765",
+        "boundary": "protected_area",
+        "name": "Kaş-Kekova Özel Çevre Koruma Bölgesi",
+        "name:en": "Kaş-Kekova Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2021/06/20210625-5.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7802892,
+          36.1772241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414450228",
+      "properties": {
+        "@id": "way/1414450228",
+        "boundary": "protected_area",
+        "name": "Köyceğiz-Dalyan Özel Çevre Koruma Bölgesi",
+        "name:en": "Köyceğiz-Dalyan Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/arsiv/24055.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6909722,
+          36.8818056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414450750",
+      "properties": {
+        "@id": "way/1414450750",
+        "boundary": "protected_area",
+        "name": "Pamukkale Özel Çevre Koruma Bölgesi",
+        "name:en": "Pamukkale Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "operator:wikidata": "Q4294547",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/arsiv/20702.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1029167,
+          37.9169445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414474671",
+      "properties": {
+        "@id": "way/1414474671",
+        "boundary": "protected_area",
+        "name": "Patara Özel Çevre Koruma Bölgesi",
+        "name:en": "Patara Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "operator:wikidata": "Q4294547",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2020/09/20200926-2.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.298234,
+          36.3008298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414490606",
+      "properties": {
+        "@id": "way/1414490606",
+        "boundary": "protected_area",
+        "name": "Salda Gölü Özel Çevre Koruma Bölgesi",
+        "name:en": "Salda Gölü Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "operator:wikidata": "Q4294547",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2019/03/20190315-2.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6730556,
+          37.53125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414491076",
+      "properties": {
+        "@id": "way/1414491076",
+        "boundary": "protected_area",
+        "name": "Karaburun-Ildır Körfezi Özel Çevre Koruma Bölgesi",
+        "name:en": "Karaburun-Ildır Körfezi Special Environmental Protected Area",
+        "operator": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "protect_class": "6",
+        "protection_title": "Özel Çevre Koruma Bölgesi",
+        "source": "https://www.resmigazete.gov.tr/eskiler/2019/03/20190315-1.pdf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4836066,
+          38.5526891
+        ]
+      }
+    }
+  ]
+}
